@@ -27,7 +27,7 @@ export const useBlogPosts = () => {
       date: 'November 30, 2026',
       readTime: '7 min read',
       author: 'Hamud Hamdan, CPA',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/sales-tax-audit-defense.jpg',
       excerpt: 'A state sales tax audit can jeopardize your cash flow and business continuity. Learn how certified CPA representation protects your rights, challenges inaccurate assessments, and achieves penalty abatement.',
       metaTitle: 'Facing a Sales Tax Audit? Professional CPA Audit Representation | Hamdan Tax',
       metaDescription: 'Under a state sales tax audit? Hamud Hamdan, CPA provides specialized audit defense, assessment reviews, and penalty abatement in Florida and across the US.',
@@ -128,13 +128,13 @@ export const useBlogPosts = () => {
 
           <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
             <img 
-              src="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80" 
-              alt="CPA reviewing state sales tax audit documentation and financial ledger compliance"
-              class="w-full h-72 object-cover"
+              src="/images/sales-tax-audit-resolution.jpg" 
+              alt="Certified CPA partner and small business owner successfully resolving Florida sales tax audit dispute"
+              class="w-full h-80 sm:h-96 object-cover"
               loading="lazy"
             />
             <div class="p-4 bg-slate-50 dark:bg-slate-900 text-xs text-center text-slate-500 italic">
-              Professional CPA audit defense prevents arbitrary state assessments and shields corporate officers from personal liability.
+              Certified CPA defense prevents arbitrary state assessments, achieves penalty reductions, and shields corporate officers from personal liability under Florida tax statutes.
             </div>
           </div>
 
