@@ -27,7 +27,7 @@ export const useBlogPosts = () => {
       date: 'November 30, 2026',
       readTime: '7 min read',
       author: 'Hamud Hamdan, CPA',
-      image: '/images/sales-tax-audit-defense.jpg',
+      image: '/images/sales-tax-audit-defense.jpg?v=2',
       excerpt: 'A state sales tax audit can jeopardize your cash flow and business continuity. Learn how certified CPA representation protects your rights, challenges inaccurate assessments, and achieves penalty abatement.',
       metaTitle: 'Facing a Sales Tax Audit? Professional CPA Audit Representation | Hamdan Tax',
       metaDescription: 'Under a state sales tax audit? Hamud Hamdan, CPA provides specialized audit defense, assessment reviews, and penalty abatement in Florida and across the US.',
@@ -128,7 +128,7 @@ export const useBlogPosts = () => {
 
           <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
             <img 
-              src="/images/sales-tax-audit-resolution.jpg" 
+              src="/images/sales-tax-audit-resolution.jpg?v=2" 
               alt="Certified CPA partner and small business owner successfully resolving Florida sales tax audit dispute"
               class="w-full h-80 sm:h-96 object-cover"
               loading="lazy"
