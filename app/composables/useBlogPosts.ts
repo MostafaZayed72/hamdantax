@@ -27,7 +27,7 @@ export const useBlogPosts = () => {
       date: 'November 30, 2026',
       readTime: '7 min read',
       author: 'Hamud Hamdan, CPA',
-      image: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
       excerpt: 'A state sales tax audit can jeopardize your cash flow and business continuity. Learn how certified CPA representation protects your rights, challenges inaccurate assessments, and achieves penalty abatement.',
       metaTitle: 'Facing a Sales Tax Audit? Professional CPA Audit Representation | Hamdan Tax',
       metaDescription: 'Under a state sales tax audit? Hamud Hamdan, CPA provides specialized audit defense, assessment reviews, and penalty abatement in Florida and across the US.',
@@ -559,7 +559,7 @@ export const useBlogPosts = () => {
       date: 'January 15, 2026',
       readTime: '5 min read',
       author: 'Hamdan Tax Advisory Team',
-      image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1000&q=80',
       excerpt: 'Building your personal credit is one of the most vital foundations for long-term financial freedom and business borrowing power.',
       content: [
         'Building your personal credit is essential for securing favorable loan terms, mortgage approvals, and even business financing. Understanding how credit scores are calculated helps you take proactive steps towards financial strength.',
@@ -577,7 +577,7 @@ export const useBlogPosts = () => {
       date: 'January 22, 2026',
       readTime: '6 min read',
       author: 'Senior CPA Partner',
-      image: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80',
       excerpt: 'Tax laws are constantly evolving. Staying ahead of regulatory updates ensures your business avoids costly penalties and maximizes legitimate deductions.',
       content: [
         'Tax legislation is dynamic, with continuous adjustments to deduction thresholds, corporate rates, and reporting standards at both federal and state levels.',
