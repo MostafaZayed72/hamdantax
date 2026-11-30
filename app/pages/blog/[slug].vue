@@ -269,20 +269,20 @@ useSeoMeta({
   keywords: () => post.value?.keywords?.join(', ') || '',
   ogTitle: () => post.value?.metaTitle || post.value?.title || '',
   ogDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
-  ogImage: () => post.value?.image || 'https://hamdantax.vercel.app/logo.png',
+  ogImage: () => post.value?.image || 'https://hamdantax.com/logo.png',
   ogType: 'article',
   ogSiteName: 'Hamdan Tax Certified Accounting & Advisory',
   twitterCard: 'summary_large_image',
   twitterTitle: () => post.value?.metaTitle || post.value?.title || '',
   twitterDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
-  twitterImage: () => post.value?.image || 'https://hamdantax.vercel.app/logo.png'
+  twitterImage: () => post.value?.image || 'https://hamdantax.com/logo.png'
 })
 
 // بناء المخطط الهيكلي لقوقل (JSON-LD Schema for Google Rich Results)
 useHead(() => {
   if (!post.value) return {}
 
-  const currentUrl = `https://hamdantax.vercel.app/blog/${post.value.slug}`
+  const currentUrl = `https://hamdantax.com/blog/${post.value.slug}`
 
   const schemaArticle = {
     '@context': 'https://schema.org',
@@ -297,18 +297,18 @@ useHead(() => {
     author: {
       '@type': 'Organization',
       name: post.value.author,
-      url: 'https://hamdantax.vercel.app/'
+      url: 'https://hamdantax.com/'
     },
     publisher: {
       '@type': 'Organization',
       name: 'Hamdan Tax Certified Accounting & Advisory',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://hamdantax.vercel.app/logo.png'
+        url: 'https://hamdantax.com/logo.png'
       }
     },
     datePublished: '2026-11-25T08:00:00+00:00',
-    dateModified: '2026-11-25T08:00:00+00:00'
+    dateModified: '2026-11-30T12:00:00+00:00'
   }
 
   const breadcrumbsSchema = {
@@ -319,13 +319,13 @@ useHead(() => {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://hamdantax.vercel.app/'
+        item: 'https://hamdantax.com/'
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog',
-        item: 'https://hamdantax.vercel.app/blog'
+        item: 'https://hamdantax.com/blog'
       },
       {
         '@type': 'ListItem',
