@@ -29,14 +29,14 @@
     </section>
 
     <!-- شبكة المقالات 3D Grid -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+    <section ref="articlesSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <article
-          v-for="(post, index) in filteredPosts"
+          v-for="(post, index) in paginatedPosts"
           :key="post.slug"
           class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl hover:shadow-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 flex flex-col group"
           data-aos="fade-up"
-          :data-aos-delay="index * 100"
+          :data-aos-delay="(index % 2) * 100"
         >
           <!-- صورة المقال -->
           <div class="relative h-60 overflow-hidden bg-slate-800">
@@ -87,13 +87,84 @@
       <div v-if="filteredPosts.length === 0" class="text-center py-16 text-slate-500">
         <p class="text-lg">No articles found matching "{{ searchQuery }}".</p>
       </div>
+
+      <!-- شريط الترقيم Pagination (١٠ مقالات في كل صفحة) -->
+      <nav
+        v-if="filteredPosts.length > 0"
+        aria-label="Blog Pagination"
+        class="mt-14 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4"
+      >
+        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">
+          Showing
+          <span class="font-bold text-slate-900 dark:text-white">{{ rangeStart }}–{{ rangeEnd }}</span>
+          of
+          <span class="font-bold text-slate-900 dark:text-white">{{ filteredPosts.length }}</span>
+          articles
+          <span class="text-slate-400 dark:text-slate-500">• Page {{ currentPage }} of {{ totalPages }}</span>
+        </p>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            :disabled="currentPage <= 1"
+            @click="goToPage(currentPage - 1)"
+            class="px-4 py-2.5 rounded-xl text-sm font-bold border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:border-slate-200 dark:disabled:hover:border-slate-800 transition cursor-pointer"
+          >
+            ← Previous
+          </button>
+
+          <template v-for="(item, idx) in visiblePages" :key="`${item}-${idx}`">
+            <span
+              v-if="item === '...'"
+              class="px-2 py-2 text-sm font-bold text-slate-400 select-none"
+            >
+              …
+            </span>
+            <button
+              v-else
+              type="button"
+              :aria-current="item === currentPage ? 'page' : undefined"
+              @click="goToPage(item)"
+              :class="[
+                'min-w-[42px] h-[42px] px-3 rounded-xl text-sm font-bold border transition cursor-pointer',
+                item === currentPage
+                  ? 'bg-brand-500 border-brand-500 text-white shadow-md shadow-brand-500/25'
+                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400'
+              ]"
+            >
+              {{ item }}
+            </button>
+          </template>
+
+          <button
+            type="button"
+            :disabled="currentPage >= totalPages"
+            @click="goToPage(currentPage + 1)"
+            class="px-4 py-2.5 rounded-xl text-sm font-bold border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:border-slate-200 dark:disabled:hover:border-slate-800 transition cursor-pointer"
+          >
+            Next →
+          </button>
+        </div>
+      </nav>
     </section>
   </div>
 </template>
 
 <script setup lang="ts">
 const { posts } = useBlogPosts()
+const route = useRoute()
+const router = useRouter()
+
+const ITEMS_PER_PAGE = 10
 const searchQuery = ref('')
+const articlesSection = ref<HTMLElement | null>(null)
+
+const parsePageParam = (val: unknown): number => {
+  const num = Number(Array.isArray(val) ? val[0] : val)
+  return Number.isInteger(num) && num >= 1 ? num : 1
+}
+
+const currentPage = ref<number>(parsePageParam(route.query.page))
 
 const filteredPosts = computed(() => {
   if (!searchQuery.value.trim()) return posts
@@ -106,14 +177,110 @@ const filteredPosts = computed(() => {
   )
 })
 
+const totalPages = computed(() => Math.max(1, Math.ceil(filteredPosts.value.length / ITEMS_PER_PAGE)))
+
+// إبقاء رقم الصفحة ضمن النطاق الصحيح عند تغير البحث أو الرابط
+watch(searchQuery, () => {
+  if (currentPage.value !== 1) {
+    goToPage(1, false)
+  }
+})
+
+watch(
+  () => route.query.page,
+  (val) => {
+    const parsed = parsePageParam(val)
+    currentPage.value = Math.min(parsed, totalPages.value)
+  }
+)
+
+watch(totalPages, (maxPage) => {
+  if (currentPage.value > maxPage) {
+    currentPage.value = maxPage
+  }
+})
+
+const paginatedPosts = computed(() => {
+  const safePage = Math.min(currentPage.value, totalPages.value)
+  const start = (safePage - 1) * ITEMS_PER_PAGE
+  return filteredPosts.value.slice(start, start + ITEMS_PER_PAGE)
+})
+
+const rangeStart = computed(() => {
+  if (filteredPosts.value.length === 0) return 0
+  return (Math.min(currentPage.value, totalPages.value) - 1) * ITEMS_PER_PAGE + 1
+})
+
+const rangeEnd = computed(() => {
+  return Math.min(Math.min(currentPage.value, totalPages.value) * ITEMS_PER_PAGE, filteredPosts.value.length)
+})
+
+const visiblePages = computed<(number | '...')[]>(() => {
+  const total = totalPages.value
+  const current = Math.min(currentPage.value, total)
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, i) => i + 1)
+  }
+  const pages: (number | '...')[] = [1]
+  if (current > 3) pages.push('...')
+  const start = Math.max(2, current - 1)
+  const end = Math.min(total - 1, current + 1)
+  for (let p = start; p <= end; p++) {
+    pages.push(p)
+  }
+  if (current < total - 2) pages.push('...')
+  pages.push(total)
+  return pages
+})
+
+const goToPage = (page: number, shouldScroll = true) => {
+  const target = Math.max(1, Math.min(page, totalPages.value))
+  currentPage.value = target
+  const nextQuery = { ...route.query }
+  if (target === 1) {
+    delete nextQuery.page
+  } else {
+    nextQuery.page = String(target)
+  }
+  router.replace({ query: nextQuery })
+  if (shouldScroll && import.meta.client) {
+    articlesSection.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+}
+
 useSeoMeta({
-  title: 'Tax Insights, Bookkeeping & Financial Strategies | Hamdan Tax Blog',
-  description: 'Expert guidance on small business bookkeeping, LLC formation, IRS tax representation, and strategic accounting in Hallandale Beach, Florida.',
-  keywords: 'business bookkeeping, small business tax planning, IRS tax laws, LLC formation, accounting advice Florida, Hamdan Tax',
+  title: () =>
+    currentPage.value > 1
+      ? `Tax Insights & Financial Strategies – Page ${currentPage.value} | Hamdan Tax Blog`
+      : 'Tax Insights, Bookkeeping & Financial Strategies | Hamdan Tax Blog',
+  description: 'Expert guidance on small business bookkeeping, LLC & S-Corp tax planning, IRS audit representation, and strategic accounting by Beacon CPAs & Tax Consultants.',
+  keywords: 'business bookkeeping, small business tax planning, LLC S-Corp tax strategy, IRS tax laws, sales tax audit defense Florida, Hamdan Tax',
   ogTitle: 'Tax Insights & Bookkeeping Strategies | Hamdan Tax Blog',
-  ogDescription: 'Expert guidance on business bookkeeping, IRS compliance, and strategic financial management.',
-  ogImage: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1200&q=80',
+  ogDescription: 'Expert guidance on business bookkeeping, year-end tax planning, IRS compliance, and strategic financial management.',
+  ogImage: 'https://hamdantax.com/images/year-end-tax-planning-2026.jpg',
   ogType: 'website',
   twitterCard: 'summary_large_image'
+})
+
+useHead(() => {
+  const links: { rel: string; href: string }[] = [
+    {
+      rel: 'canonical',
+      href: currentPage.value > 1 ? `https://hamdantax.com/blog?page=${currentPage.value}` : 'https://hamdantax.com/blog'
+    }
+  ]
+  if (currentPage.value > 1) {
+    links.push({
+      rel: 'prev',
+      href: currentPage.value === 2 ? 'https://hamdantax.com/blog' : `https://hamdantax.com/blog?page=${currentPage.value - 1}`
+    })
+  }
+  if (currentPage.value < totalPages.value) {
+    links.push({
+      rel: 'next',
+      href: `https://hamdantax.com/blog?page=${currentPage.value + 1}`
+    })
+  }
+  return { link: links }
 })
 </script>
