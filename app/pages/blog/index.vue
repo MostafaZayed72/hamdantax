@@ -257,7 +257,7 @@ useSeoMeta({
   keywords: 'business bookkeeping, small business tax planning, LLC S-Corp tax strategy, IRS tax laws, sales tax audit defense Florida, Hamdan Tax',
   ogTitle: 'Tax Insights & Bookkeeping Strategies | Hamdan Tax Blog',
   ogDescription: 'Expert guidance on business bookkeeping, year-end tax planning, IRS compliance, and strategic financial management.',
-  ogImage: 'https://hamdantax.com/images/year-end-tax-planning-2026.jpg',
+  ogImage: 'https://hamdantax.com/images/year-end-tax-planning-2026.webp',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })

@@ -29,7 +29,7 @@ export const useBlogPosts = () => {
       dateIso: '2026-12-02T12:00:00+00:00',
       readTime: '8 min read',
       author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
-      image: '/images/year-end-tax-planning-2026.jpg',
+      image: '/images/year-end-tax-planning-2026.webp',
       excerpt: 'Once December 31, 2026 passes, most high-impact business tax reduction strategies close forever. Use this actionable 7-step CPA checklist for US LLC and S-Corp owners to legally save thousands before year-end.',
       metaTitle: '2026 Year-End Tax Planning Checklist for LLC & S-Corp | Hamdan Tax',
       metaDescription: 'Protect your 2026 business profits before December 31st. Complete IRS Section 179, S-Corp W-2 payroll, Solo 401(k), Accountable Plan & entity checklist by Beacon CPAs.',
@@ -208,7 +208,7 @@ export const useBlogPosts = () => {
 
           <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
             <img
-              src="/images/llc-scorp-tax-strategy-2026.jpg"
+              src="/images/llc-scorp-tax-strategy-2026.webp"
               alt="Senior male Certified Public Accountant reviewing 2026 LLC and S-Corp year-end tax projections, Section 179 deductions, and retirement strategies"
               class="w-full h-80 sm:h-96 object-cover"
               loading="lazy"
@@ -418,7 +418,7 @@ export const useBlogPosts = () => {
       dateIso: '2026-11-30T12:00:00+00:00',
       readTime: '7 min read',
       author: 'Hamud Hamdan, CPA',
-      image: '/images/sales-tax-audit-defense.jpg?v=2',
+      image: '/images/sales-tax-audit-defense.webp',
       excerpt: 'A state sales tax audit can jeopardize your cash flow and business continuity. Learn how certified CPA representation protects your rights, challenges inaccurate assessments, and achieves penalty abatement.',
       metaTitle: 'Facing a Sales Tax Audit? Professional CPA Audit Representation | Hamdan Tax',
       metaDescription: 'Under a state sales tax audit? Hamud Hamdan, CPA provides specialized audit defense, assessment reviews, and penalty abatement in Florida and across the US.',
@@ -519,7 +519,7 @@ export const useBlogPosts = () => {
 
           <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
             <img 
-              src="/images/sales-tax-audit-resolution.jpg?v=2" 
+              src="/images/sales-tax-audit-resolution.webp" 
               alt="Certified CPA partner and small business owner successfully resolving Florida sales tax audit dispute"
               class="w-full h-80 sm:h-96 object-cover"
               loading="lazy"
