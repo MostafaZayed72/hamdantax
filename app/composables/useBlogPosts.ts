@@ -4,6 +4,7 @@ export interface BlogPost {
   subtitle: string
   category: string
   date: string
+  dateIso?: string
   readTime: string
   author: string
   image: string
@@ -20,11 +21,401 @@ export interface BlogPost {
 export const useBlogPosts = () => {
   const posts: BlogPost[] = [
     {
+      slug: '2026-year-end-tax-planning-checklist-llc-scorp-business-owners',
+      title: 'The Complete 2026 Year-End Tax Planning Checklist for US Business Owners (LLC & S-Corp Guide)',
+      subtitle: 'Seven high-impact December tax strategies—from S-Corp W-2 payroll and IRS Section 179 to Solo 401(k) plans and Accountable Plans—to legally protect your 2026 profits before December 31st.',
+      category: 'Tax Strategy & Year-End Planning',
+      date: 'December 2, 2026',
+      dateIso: '2026-12-02T12:00:00+00:00',
+      readTime: '8 min read',
+      author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
+      image: '/images/year-end-tax-planning-2026.jpg',
+      excerpt: 'Once December 31, 2026 passes, most high-impact business tax reduction strategies close forever. Use this actionable 7-step CPA checklist for US LLC and S-Corp owners to legally save thousands before year-end.',
+      metaTitle: '2026 Year-End Tax Planning Checklist for LLC & S-Corp | Hamdan Tax',
+      metaDescription: 'Protect your 2026 business profits before December 31st. Complete IRS Section 179, S-Corp W-2 payroll, Solo 401(k), Accountable Plan & entity checklist by Beacon CPAs.',
+      keywords: [
+        '2026 year-end tax planning checklist',
+        'LLC year-end tax strategy 2026',
+        'S-Corp year-end tax planning guide',
+        'S-Corp reasonable compensation W-2 payroll',
+        'IRS Section 179 bonus depreciation 2026',
+        'Solo 401k December 31 deadline',
+        'SEP IRA contribution limits small business',
+        'S-Corp accountable plan reimbursement',
+        'cash basis tax planning accelerate expenses',
+        'LLC to S-Corp election 2027',
+        'Beacon CPAs & Tax Consultants',
+        'Hamdan Tax CPA advisory'
+      ],
+      keyTakeaways: [
+        'December 31, 2026 is a hard statutory cutoff for S-Corp W-2 owner payroll, Solo 401(k) plan adoption, Accountable Plan reimbursements, and Section 179 placed-in-service rules.',
+        'Always reconcile your YTD Profit & Loss statement and run a CPA tax projection before purchasing equipment or funding retirement accounts.',
+        'Under IRS Section 179, qualifying equipment and heavy business vehicles (over 6,000 lbs. GVWR) must be delivered and placed in service—not merely ordered—by December 31, 2026.',
+        'An IRS-compliant Accountable Plan lets S-Corp owners reimburse documented home-office, mileage, and travel costs tax-free while giving the company a 100% deduction.',
+        'Single-Member LLCs and Partnerships netting over $60,000–$80,000+ should evaluate an S-Corp election for 2027 to curb unnecessary 15.3% self-employment taxes.'
+      ],
+      faqs: [
+        {
+          question: 'Which 2026 business tax moves MUST be completed on or before December 31, 2026?',
+          answer: 'Hard December 31 deadlines include running your final S-Corp W-2 owner payroll, officially adopting a Solo 401(k) plan for 2026 employee deferrals, receiving and placing Section 179 equipment or vehicles into business service, issuing Accountable Plan expense reimbursements, and paying deductible cash-basis expenses.'
+        },
+        {
+          question: 'If I order and pay for equipment in late December 2026, does it qualify for a 2026 Section 179 write-off?',
+          answer: 'No. Under IRS placed-in-service rules, merely signing a purchase order or paying an invoice in December is not enough. The equipment, software, or qualifying heavy vehicle must be physically delivered, installed, and ready for active business use on or before December 31, 2026.'
+        },
+        {
+          question: 'What happens if an S-Corp owner takes distributions all year without running W-2 payroll?',
+          answer: 'The IRS actively audits S-Corporations that pay zero or artificially low officer wages. If audited, the IRS can reclassify shareholder distributions as W-2 wages, triggering retroactive 15.3% FICA payroll taxes, late deposit penalties, and compounding interest. Final 2026 W-2 payroll must be processed before December 31.'
+        },
+        {
+          question: 'Should a profitable business owner choose a Solo 401(k) or a SEP IRA for 2026?',
+          answer: 'A Solo 401(k) often allows higher total contributions at moderate income levels for owner-only businesses (and spouses) because it combines employee salary deferrals with employer profit-sharing—but the plan must be adopted by December 31, 2026. A SEP IRA offers simpler administration, allows contributions up to 25% of eligible compensation/net earnings (within annual IRS caps), and can still be opened and funded up to your 2026 tax return deadline including extensions.'
+        },
+        {
+          question: 'When does switching from a Single-Member LLC to an S-Corporation make financial sense?',
+          answer: 'Once an LLC consistently generates roughly $60,000 to $80,000+ in annual net profit, self-employment taxes become substantial. Electing S-Corp status ahead of 2027 allows you to split income between reasonable W-2 wages and profit distributions exempt from FICA tax, frequently saving thousands each year after accounting for payroll and corporate return compliance.'
+        }
+      ],
+      content: [
+        'As the calendar turns to December, profitable business owners face one of the most critical financial windows of the year. Once December 31, 2026 passes, the door closes on most high-impact tax reduction strategies for the 2026 tax year.',
+        'At Beacon CPAs & Tax Consultants, led by CPAs, EAs, and Attorneys, we work with growing LLCs and S-Corps nationwide to turn year-end compliance into measurable tax savings.',
+        'Use this 7-step year-end tax planning checklist—covering tax projections, S-Corp W-2 payroll, Section 179 depreciation, Solo 401(k) and SEP IRA funding, Accountable Plans, cash-basis timing, and 2027 entity structuring—before December 31st.'
+      ],
+      htmlContent: `
+        <div class="space-y-8">
+          <p class="text-xl font-medium text-slate-800 dark:text-slate-200 leading-relaxed">
+            As the calendar turns to December, profitable business owners face one of the most critical financial windows of the year. Once <strong class="text-rose-600 dark:text-rose-400">December 31, 2026</strong> passes, the door closes on most high-impact tax reduction strategies for the 2026 tax year—leaving you with limited options when filing season arrives in spring.
+          </p>
+
+          <p>
+            Whether you operate a service agency, construction firm, medical practice, logistics company, consulting business, or retail operation, proactive tax planning in December can legally save your business <strong>thousands—or even tens of thousands—of dollars</strong>.
+          </p>
+
+          <p>
+            At <strong>Beacon CPAs &amp; Tax Consultants</strong>, led by <strong>CPAs, EAs, and Attorneys</strong>, we work with growing LLCs and S-Corps nationwide to turn year-end compliance into measurable tax savings. Use this actionable checklist before December 31st to protect your 2026 profits.
+          </p>
+
+          <div class="my-8 p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-rose-50 dark:from-slate-900 dark:to-slate-850 border-l-4 border-amber-500 shadow-sm">
+            <h4 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-2">
+              <span>⏰</span> Critical Year-End Reminder: Strategy Happens Before Filing Season
+            </h4>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              Tax preparation records history; tax planning shapes it. W-2 owner wages cannot be backdated into 2026, and equipment ordered in December without being delivered and <strong>placed in service</strong> by December 31st will miss the 2026 write-off window.
+            </p>
+          </div>
+
+          <h2 id="step-1-tax-projection" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-4 pb-2 border-b border-slate-200 dark:border-slate-800">
+            1. Run a Year-End Tax Projection Before Making Moves
+          </h2>
+
+          <p>
+            Guessing your tax liability is one of the costliest mistakes a business owner can make. Before executing any year-end purchases or retirement contributions, review your <strong>Year-to-Date (YTD) Profit &amp; Loss (P&amp;L)</strong> statement through November and project your December net income.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 my-6">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Why It Matters</div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                A CPA-prepared tax projection tells you your exact marginal tax bracket and shows how much each dollar of deductions will actually save you—preventing unnecessary cash outlays just to chase low-value write-offs.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-2">Action Step</div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                Reconcile all business bank accounts and credit cards now so your books accurately reflect your true 2026 profit before any tax elections are finalized.
+              </p>
+            </div>
+          </div>
+
+          <h2 id="step-2-scorp-payroll" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            2. Finalize S-Corp Reasonable Compensation &amp; W-2 Payroll
+          </h2>
+
+          <p>
+            If your business is taxed as an <strong>S-Corporation</strong>, the IRS closely scrutinizes how much you pay yourself via <strong>W-2 wages</strong> versus <strong>owner distributions</strong>.
+          </p>
+
+          <ul class="space-y-4 my-5 list-none pl-0">
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-rose-500 text-lg mt-0.5">⚠️</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Avoid IRS Penalties:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  Taking profits solely as distributions without running reasonable W-2 payroll can trigger IRS reclassification, back payroll taxes, and steep penalties.
+                </span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-brand-500 text-lg mt-0.5">✔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Optimize Payroll Taxes:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  Conversely, overpaying yourself on W-2 wages subjects more income to the <strong>15.3% FICA tax</strong> unnecessarily.
+                </span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60">
+              <span class="text-emerald-600 dark:text-emerald-400 text-lg mt-0.5">➔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Action Step:</strong>
+                <span class="text-slate-700 dark:text-slate-300 text-sm block mt-1">
+                  Ensure your final 2026 owner payroll run is processed and reported <strong>before December 31st</strong>, as W-2 wages cannot be backdated into the prior year.
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <h2 id="step-3-section-179" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            3. Leverage IRS Section 179 &amp; Bonus Depreciation
+          </h2>
+
+          <p>
+            Planning to upgrade your equipment, technology, or commercial vehicles? Under <strong>IRS Section 179</strong>, businesses can deduct the full purchase price of qualifying equipment and software bought or financed during the 2026 tax year—up to statutory limits.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 my-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 font-bold flex items-center justify-center mb-3">01</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Machinery &amp; Workspace</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Computers, servers, office furniture, and industry-specific machinery purchased or financed for active operations.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 font-bold flex items-center justify-center mb-3">02</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Business Software &amp; Tech</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Off-the-shelf business software, accounting platforms, and POS/CRM hardware placed into business use.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-bold flex items-center justify-center mb-3">03</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Heavy Business Vehicles</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Qualifying heavy commercial vehicles and SUVs (over <strong>6,000 lbs. GVWR</strong>) used more than 50% for business.
+              </p>
+            </div>
+          </div>
+
+          <div class="my-6 p-5 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border-l-4 border-rose-500">
+            <h4 class="text-sm font-bold text-rose-800 dark:text-rose-300 mb-1">Critical IRS Rule: "Placed in Service" Requirement</h4>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              Simply ordering or paying for equipment in December is <strong>not enough</strong>. The asset must be delivered and <strong>placed in service on or before December 31, 2026</strong> to qualify for a 2026 write-off.
+            </p>
+          </div>
+
+          <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
+            <img
+              src="/images/llc-scorp-tax-strategy-2026.jpg"
+              alt="Senior male Certified Public Accountant reviewing 2026 LLC and S-Corp year-end tax projections, Section 179 deductions, and retirement strategies"
+              class="w-full h-80 sm:h-96 object-cover"
+              loading="lazy"
+            />
+            <div class="p-4 bg-slate-50 dark:bg-slate-900 text-xs text-center text-slate-500 italic">
+              A structured December CPA review aligns W-2 payroll, Section 179 depreciation, retirement contributions, and entity elections before statutory deadlines close.
+            </div>
+          </div>
+
+          <h2 id="step-4-retirement-plans" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            4. Establish &amp; Fund Tax-Sheltered Retirement Plans
+          </h2>
+
+          <p>
+            High-earning business owners can shelter substantial profits from immediate federal income tax by contributing to qualified business retirement accounts:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-brand-50 dark:bg-brand-950/60 text-brand-600 dark:text-brand-400 mb-3">Adopt by Dec 31, 2026</span>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Solo 401(k)</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Ideal for owner-only businesses (and spouses). Your Solo 401(k) plan must be <strong>officially adopted by December 31, 2026</strong> to make employee salary deferrals for the 2026 tax year, even though actual funding can extend up to your tax filing deadline.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 mb-3">Flexible Filing-Date Cutoff</span>
+              <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">SEP IRA</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Allows contributions of up to <strong>25% of net self-employment earnings or W-2 compensation</strong> (subject to annual IRS caps) and can be established and funded up until your 2026 tax return deadline (including extensions).
+              </p>
+            </div>
+          </div>
+
+          <h2 id="step-5-accountable-plan" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            5. Reimburse Out-of-Pocket Business Expenses via an Accountable Plan
+          </h2>
+
+          <p>
+            Many LLC and S-Corp owners pay for business mileage, home office expenses, cell phone plans, or client travel from personal accounts without properly reimbursing themselves.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 my-6">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">How It Works</div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                Under an IRS-compliant <strong>Accountable Plan</strong>, your S-Corp can reimburse you <strong>tax-free</strong> for documented business expenses, while the company claims a <strong>100% business deduction</strong>.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/60">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-2">Action Step</div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                Submit all 2026 expense reports, mileage logs, and home-office calculations to your business and issue the reimbursement check before year-end.
+              </p>
+            </div>
+          </div>
+
+          <h2 id="step-6-timing-strategies" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            6. Defer Income or Accelerate Deductible Expenses Strategically
+          </h2>
+
+          <p>
+            If your business uses <strong>cash-basis accounting</strong> (as most small businesses do), timing your cash inflows and outflows in late December directly impacts your 2026 taxable income:
+          </p>
+
+          <ul class="space-y-4 my-5 list-none pl-0">
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-brand-500 text-lg mt-0.5">✔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Accelerate Expenses:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  Prepay January rent, business insurance premiums, software subscriptions, or routine vendor supplies before December 31st (within IRS 12-month safe-harbor rules).
+                </span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-brand-500 text-lg mt-0.5">✔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Defer Year-End Billing:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  If your 2026 tax bracket is unusually high and you expect lower margins in Q1 2027, delaying late-December client invoicing until early January shifts that taxable revenue into 2027.
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <h2 id="step-7-entity-structure" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            7. Review Entity Structure Ahead of 2027
+          </h2>
+
+          <p>
+            If you operated as a <strong>Single-Member LLC</strong> or <strong>Partnership</strong> in 2026 and generated over <strong>$60,000–$80,000+</strong> in net profit, you likely paid significant self-employment taxes on every dollar of profit.
+          </p>
+
+          <p>
+            While an S-Corp election for 2026 generally requires earlier filing (unless qualifying for IRS late-election relief), December is the ideal time to evaluate whether <strong>electing S-Corp status for 2027</strong> will save you thousands next year.
+          </p>
+
+          <h2 id="year-end-deadlines-summary" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Quick-Reference: 2026 Year-End Tax Action Deadlines
+          </h2>
+
+          <div class="overflow-x-auto my-6">
+            <table class="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <thead class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold">
+                <tr>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Tax Strategy</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Applicable Entity</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700 text-brand-600 dark:text-brand-400">Key Deadline</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">S-Corp Final W-2 Owner Payroll</td>
+                  <td class="p-4">S-Corporation</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">December 31, 2026 (Hard Cutoff)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Section 179 Equipment &amp; Heavy Vehicles</td>
+                  <td class="p-4">LLC, S-Corp, C-Corp</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Placed in Service by Dec 31, 2026</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Solo 401(k) Plan Adoption</td>
+                  <td class="p-4">Owner-Only Businesses</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Adopt by Dec 31, 2026 (Fund by Return Due Date)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Accountable Plan Expense Reimbursements</td>
+                  <td class="p-4">S-Corporation</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Reimburse Before Dec 31, 2026</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Cash-Basis Expense Acceleration</td>
+                  <td class="p-4">Cash-Basis LLC &amp; S-Corp</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Paid on or Before Dec 31, 2026</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">SEP IRA Setup &amp; Funding</td>
+                  <td class="p-4">LLC, Sole Prop, S-Corp</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-semibold">2026 Tax Filing Deadline (Incl. Extensions)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="dont-leave-thousands" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Don’t Leave Thousands on the Table Before December 31st
+          </h2>
+
+          <p>
+            <strong>Tax preparation looks backward at what already happened; tax strategy looks forward while you still have time to change the outcome.</strong>
+          </p>
+
+          <p>
+            At <strong>Beacon CPAs &amp; Tax Consultants</strong>, we help business owners across <strong>Miami, Los Angeles, New York, Texas, and nationwide</strong> build audit-ready books, optimize entity structures, and legally minimize IRS tax liabilities across every industry.
+          </p>
+
+          <div class="my-10 p-8 rounded-3xl bg-gradient-to-br from-brand-900 via-slate-900 to-sky-950 text-white shadow-2xl border border-brand-500/30">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-300">2026 Year-End Advisory Window</span>
+                <h3 class="text-2xl font-black text-white mt-1">Ready for Your 2026 Year-End Tax Review?</h3>
+                <p class="text-sm text-slate-300 mt-2 max-w-xl leading-relaxed">
+                  Speak directly with our team of CPAs, EAs, and Tax Attorneys before December 31st to run your 2026 projection, optimize S-Corp payroll, and lock in every legal deduction.
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-200">
+                  <a href="tel:+18332558291" class="hover:text-brand-300 transition no-underline text-slate-200">📞 Call / WhatsApp: 833-255-8291</a>
+                  <span>•</span>
+                  <a href="https://hamdantax.com" class="hover:text-brand-300 transition no-underline text-slate-200">🌐 hamdantax.com</a>
+                  <span>•</span>
+                  <span>📍 Serving Business Owners Nationwide</span>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                <a
+                  href="https://wa.me/18332558291"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  💬 Chat with Beacon CPAs
+                </a>
+                <a
+                  href="/contact-us"
+                  class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-500 to-sky-500 hover:from-brand-600 hover:to-sky-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  Schedule Tax Review
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 p-5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            <strong>Disclaimer:</strong> This article is provided for informational purposes only and does not constitute formal legal or tax advice. Tax laws and deduction limits depend on your specific business entity and financial situation. Consult a licensed Certified Public Accountant before implementing any tax strategy.
+          </div>
+        </div>
+      `
+    },
+    {
       slug: 'facing-sales-tax-audit-professional-representation-florida',
       title: 'Facing a Sales Tax Audit? How Professional CPA Representation Protects Your Business',
       subtitle: 'Navigate aggressive state tax inquiries, challenge arbitrary assessments, and abate severe financial penalties with certified audit defense.',
       category: 'Sales Tax & Audit Defense',
       date: 'November 30, 2026',
+      dateIso: '2026-11-30T12:00:00+00:00',
       readTime: '7 min read',
       author: 'Hamud Hamdan, CPA',
       image: '/images/sales-tax-audit-defense.jpg?v=2',

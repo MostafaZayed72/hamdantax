@@ -262,6 +262,14 @@ const handleComment = () => {
   }
 }
 
+// تحويل رابط الصورة النسبي إلى رابط مطلق لتحسين معاينة السوشيال ميديا وجوجل
+const absolutePostImage = computed(() => {
+  const img = post.value?.image
+  if (!img) return 'https://hamdantax.com/logo.png'
+  if (img.startsWith('http://') || img.startsWith('https://')) return img
+  return `https://hamdantax.com${img.startsWith('/') ? '' : '/'}${img}`
+})
+
 // إعداد بيانات السيو الشاملة (SEO Meta Tags & Social Graphs)
 useSeoMeta({
   title: () => post.value ? (post.value.metaTitle || `${post.value.title} | Hamdan Tax`) : 'Article | Hamdan Tax',
@@ -269,13 +277,13 @@ useSeoMeta({
   keywords: () => post.value?.keywords?.join(', ') || '',
   ogTitle: () => post.value?.metaTitle || post.value?.title || '',
   ogDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
-  ogImage: () => post.value?.image || 'https://hamdantax.com/logo.png',
+  ogImage: () => absolutePostImage.value,
   ogType: 'article',
   ogSiteName: 'Hamdan Tax Certified Accounting & Advisory',
   twitterCard: 'summary_large_image',
   twitterTitle: () => post.value?.metaTitle || post.value?.title || '',
   twitterDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
-  twitterImage: () => post.value?.image || 'https://hamdantax.com/logo.png'
+  twitterImage: () => absolutePostImage.value
 })
 
 // بناء المخطط الهيكلي لقوقل (JSON-LD Schema for Google Rich Results)
@@ -283,6 +291,7 @@ useHead(() => {
   if (!post.value) return {}
 
   const currentUrl = `https://hamdantax.com/blog/${post.value.slug}`
+  const publishedIso = post.value.dateIso || '2026-11-25T08:00:00+00:00'
 
   const schemaArticle = {
     '@context': 'https://schema.org',
@@ -293,7 +302,7 @@ useHead(() => {
     },
     headline: post.value.title,
     description: post.value.metaDescription || post.value.excerpt,
-    image: post.value.image,
+    image: absolutePostImage.value,
     author: {
       '@type': 'Organization',
       name: post.value.author,
@@ -307,8 +316,8 @@ useHead(() => {
         url: 'https://hamdantax.com/logo.png'
       }
     },
-    datePublished: '2026-11-25T08:00:00+00:00',
-    dateModified: '2026-11-30T12:00:00+00:00'
+    datePublished: publishedIso,
+    dateModified: publishedIso
   }
 
   const breadcrumbsSchema = {
