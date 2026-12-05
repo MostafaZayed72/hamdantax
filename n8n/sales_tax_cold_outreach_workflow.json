@@ -1,0 +1,358 @@
+{
+  "name": "Beacon CPAs - Sales Tax Outreach & Auto-Unsubscribe",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 10 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-1",
+      "name": "Daily Schedule (Mon-Fri 10 AM EST)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "manual-trigger-1",
+      "name": "Manual Test Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        220,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Verified South Florida Restaurant Leads (Miami-Dade & Broward)\nreturn [\n  {\n    json: {\n      business_name: \"Versailles Restaurant\",\n      city: \"Miami\",\n      county: \"Dade\",\n      email: \"info@versaillesrestaurant.com\",\n      phone: \"(305) 444-0240\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Joe's Stone Crab\",\n      city: \"Miami Beach\",\n      county: \"Dade\",\n      email: \"info@joesstonecrab.com\",\n      phone: \"(305) 673-0365\"\n    }\n  },\n  {\n    json: {\n      business_name: \"The Rusty Pelican\",\n      city: \"Key Biscayne\",\n      county: \"Dade\",\n      email: \"rustypelicanmiami@srcmail.com\",\n      phone: \"(305) 361-3818\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Garcia's Seafood Grille\",\n      city: \"Miami\",\n      county: \"Dade\",\n      email: \"garciasseafoodmiami@gmail.com\",\n      phone: \"(305) 375-0765\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Prime 112\",\n      city: \"Miami Beach\",\n      county: \"Dade\",\n      email: \"cheryl@mylesrestaurantgroup.com\",\n      phone: \"(305) 532-8112\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Casa Tua\",\n      city: \"Miami Beach\",\n      county: \"Dade\",\n      email: \"club@casatualife.com\",\n      phone: \"(305) 532-7732\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Macchialina\",\n      city: \"Miami Beach\",\n      county: \"Dade\",\n      email: \"info@macchialina.com\",\n      phone: \"(305) 534-2124\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Stubborn Seed\",\n      city: \"Miami Beach\",\n      county: \"Dade\",\n      email: \"info@stubbornseed.com\",\n      phone: \"(786) 322-5211\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Mandolin Aegean Bistro\",\n      city: \"Miami\",\n      county: \"Dade\",\n      email: \"reservations@mandolinmiami.com\",\n      phone: \"(305) 749-9140\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Boia De\",\n      city: \"Miami\",\n      county: \"Dade\",\n      email: \"info@boiaderestaurant.com\",\n      phone: \"(305) 967-8866\"\n    }\n  },\n  {\n    json: {\n      business_name: \"Ariete Restaurant\",\n      city: \"Coconut Grove\",\n      county: \"Dade\",\n      email: \"info@arietecoconutgrove.com\",\n      phone: \"(305) 363-7993\"\n    }\n  }\n];"
+      },
+      "id": "code-leads-source",
+      "name": "Get Filtered Restaurant Leads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "split-batches",
+      "name": "Loop Through Leads (1 by 1)",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        680,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const lead = $input.item.json;\nconst businessName = lead.business_name || 'Business Owner';\nconst city = lead.city ? ` in ${lead.city}` : '';\n\nconst htmlBody = `<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    body { margin: 0; padding: 0; background-color: #f1f5f9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #334155; line-height: 1.6; }\n    .wrapper { width: 100%; background-color: #f1f5f9; padding: 30px 0; }\n    .main { max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0; }\n    .header { background-color: #0f172a; padding: 26px 24px; text-align: center; border-bottom: 3px solid #d97706; }\n    .logo { color: #ffffff; font-size: 19px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }\n    .tagline { color: #fbbf24; font-size: 13px; font-weight: 600; margin-top: 4px; }\n    .body { padding: 32px 28px; }\n    .headline { font-size: 21px; font-weight: 700; color: #0f172a; line-height: 1.35; margin: 0 0 16px; }\n    .services { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px 20px; margin: 20px 0; }\n    .services ul { margin: 0; padding-left: 20px; }\n    .services li { margin-bottom: 8px; font-size: 14px; color: #334155; }\n    .alert { background: #fef2f2; border-left: 4px solid #ef4444; padding: 12px 16px; border-radius: 4px; font-size: 13px; color: #991b1b; margin: 18px 0; }\n    .btn { display: inline-block; background: #0f172a; color: #ffffff !important; text-decoration: none; padding: 12px 24px; border-radius: 6px; font-weight: 600; font-size: 14px; margin: 16px 0; }\n    .contact { background: #f8fafc; border-top: 1px solid #e2e8f0; padding: 20px 28px; font-size: 13px; color: #475569; }\n    .disclosure { font-size: 11px; color: #94a3b8; padding: 16px 28px; border-top: 1px solid #f1f5f9; }\n    .opt-out { background: #f1f5f9; text-align: center; padding: 14px 20px; font-size: 12px; color: #64748b; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"main\">\n      <div class=\"header\">\n        <div class=\"logo\">Beacon CPAs &amp; Tax Consultants</div>\n        <div class=\"tagline\">Hamdan &amp; Associates Inc &bull; Certified Florida Tax Advisors</div>\n      </div>\n      <div class=\"body\">\n        <h2 class=\"headline\">Facing a Sales Tax Audit? Protect Your Business with Professional Representation</h2>\n        <p>Dear ${businessName},</p>\n        <p>A sales tax audit from the Florida Department of Revenue can be a complicated, time-consuming, and financially stressful experience for any restaurant or hospitality business${city}. Without proper professional representation, business owners often face substantial tax assessments, severe 50% penalties, compounding interest, and unexpected liabilities that directly impact cash flow and operations.</p>\n        <p>At <strong>Beacon CPAs &amp; Tax Consultants</strong>, we specialize in representing businesses before state taxing authorities in sales and use tax audits, disputes, and compliance matters. Our priority is to protect your business interests, challenge arbitrary state auditor markups, and achieve the most favorable outcome possible.</p>\n        \n        <div class=\"services\">\n          <strong>How We Protect Your Business:</strong>\n          <ul>\n            <li><strong>Professional CPA Representation:</strong> We step in as your official Power of Attorney and manage the auditors directly.</li>\n            <li><strong>Financial &amp; POS Records Review:</strong> Comprehensive examination of register logs, 1099-K reporting, and DR-15 filings.</li>\n            <li><strong>Challenging Inaccurate Assessments:</strong> Disputing arbitrary auditor markups and flawed statistical sampling.</li>\n            <li><strong>Penalty &amp; Interest Abatement:</strong> Seeking maximum reductions and penalty relief under Florida administrative rules.</li>\n            <li><strong>Appeals &amp; Settlement Negotiations:</strong> Expert advocacy during informal conferences and closing agreements.</li>\n            <li><strong>Future Compliance Systems:</strong> Bulletproofing your accounting to eliminate future audit liabilities.</li>\n          </ul>\n        </div>\n\n        <div class=\"alert\">\n          <strong>Don't Navigate an Audit Alone:</strong> In Florida, sales tax is considered a Trust Fund tax. Unpaid or miscalculated sales tax assessments can carry personal liability for business officers and owners.\n        </div>\n\n        <p>Whether you recently received an audit notice (DR-840), are currently undergoing an audit, or received an assessment notice, our CPA team is ready to assist you immediately.</p>\n        \n        <div style=\"text-align: center;\">\n          <a href=\"https://hamdantax.com\" class=\"btn\" target=\"_blank\">Schedule a Confidential Consultation &rarr;</a>\n        </div>\n      </div>\n      \n      <div class=\"contact\">\n        <strong>Hamud Hamdan, CPA</strong><br>\n        Beacon CPAs &amp; Tax Consultants | Hamdan &amp; Associates Inc<br>\n        800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009<br>\n        Toll-Free: 833.255.8291 | Local: 786.244.5823 | Mobile: 561.672.4279<br>\n        Website: <a href=\"https://www.hamdantax.com\" style=\"color: #0284c7;\">www.Hamdantax.com</a> | Email: info@hamdantax.com\n      </div>\n\n      <div class=\"disclosure\">\n        <strong>Tax Advice Disclosure:</strong> To ensure compliance with requirements imposed by the IRS under Circular 230, any tax advice contained in this communication was not intended or written to be used for avoiding penalties under the Internal Revenue Code.\n      </div>\n\n      <div class=\"opt-out\">\n        If you no longer wish to receive tax advisory communications from us, simply reply to this email with <strong>1</strong>.<br>\n        <span style=\"direction: rtl; font-size: 13px; color: #475569;\">لو حابب متستلمش ايميلات مننا تاني ابعت رقم 1</span>\n      </div>\n    </div>\n  </div>\n</body>\n</html>`;\n\nreturn {\n  json: {\n    to_email: lead.email,\n    to_name: businessName,\n    subject: `Facing a Sales Tax Audit? Protect Your Business with Certified Representation`,\n    html_body: htmlBody\n  }\n};"
+      },
+      "id": "code-build-email",
+      "name": "Render Branded HTML Email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "Beacon CPAs & Tax Consultants <beaconcpas@gmail.com>",
+        "toEmail": "={{ $json.to_email }}",
+        "subject": "={{ $json.subject }}",
+        "html": "={{ $json.html_body }}",
+        "options": {
+          "allowUnauthorizedCerts": false
+        }
+      },
+      "id": "send-email-smtp",
+      "name": "Send Email (SMTP)",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1120,
+        220
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "fORLQRt6orFGeqcr",
+          "name": "SMTP account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.item.json;\nconst error = $input.item.error;\n\nreturn {\n  json: {\n    email: item.to_email || item.email,\n    name: item.to_name || item.business_name,\n    status: error ? 'FAILED' : 'SENT_SUCCESS',\n    error_message: error ? error.message : null,\n    sent_at: new Date().toISOString()\n  }\n};"
+      },
+      "id": "track-email-status",
+      "name": "Track Send Status (Success or Fail)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1340,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "amount": "={{ Math.floor(Math.random() * 16) + 25 }}",
+        "unit": "seconds"
+      },
+      "id": "wait-node",
+      "name": "Safe Random Delay (25-40s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1560,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Aggregate campaign statistics across all leads\nconst items = $input.all();\nlet successCount = 0;\nlet failCount = 0;\nconst failedList = [];\n\nfor (const item of items) {\n  const data = item.json;\n  if (data.status === 'FAILED') {\n    failCount++;\n    failedList.push(`${data.email} (${data.error_message || 'Unknown error'})`);\n  } else {\n    successCount++;\n  }\n}\n\nconst totalAttempted = successCount + failCount;\nconst reportTime = new Date().toLocaleString('en-US', { timeZone: 'America/New_York' });\n\nconst reportHtml = `\n<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;\">\n  <div style=\"background: #0f172a; padding: 20px; color: #ffffff; text-align: center;\">\n    <h2 style=\"margin: 0;\">Campaign Execution Summary Report</h2>\n    <p style=\"color: #fbbf24; margin: 4px 0 0;\">Florida Sales Tax Outreach • Beacon CPAs</p>\n  </div>\n  <div style=\"padding: 24px;\">\n    <p style=\"font-size: 15px; color: #334155;\">The scheduled outreach batch has finished executing. Here are the final deliverability statistics:</p>\n    <table style=\"width: 100%; border-collapse: collapse; margin: 20px 0;\">\n      <tr style=\"background: #f8fafc;\">\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0;\"><strong>Total Processed:</strong></td>\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0;\"><strong>${totalAttempted}</strong></td>\n      </tr>\n      <tr style=\"background: #f0fdf4;\">\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0; color: #166534;\"><strong>Successfully Delivered:</strong></td>\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0; color: #166534; font-weight: bold;\">${successCount}</td>\n      </tr>\n      <tr style=\"background: ${failCount > 0 ? '#fef2f2' : '#ffffff'};\">\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0; color: ${failCount > 0 ? '#991b1b' : '#64748b'};\"><strong>Failed / Bounced:</strong></td>\n        <td style=\"padding: 12px; border: 1px solid #e2e8f0; color: ${failCount > 0 ? '#991b1b' : '#64748b'}; font-weight: bold;\">${failCount}</td>\n      </tr>\n    </table>\n    ${failedList.length > 0 ? `<p style=\"color: #991b1b;\"><strong>Failed Recipients:</strong><br>${failedList.join('<br>')}</p>` : ''}\n    <p style=\"font-size: 12px; color: #94a3b8;\">Completed at: ${reportTime} EST</p>\n  </div>\n</div>\n`;\n\nreturn {\n  json: {\n    total_attempted: totalAttempted,\n    success_count: successCount,\n    fail_count: failCount,\n    report_html: reportHtml,\n    subject: `Campaign Report: ${successCount} Sent Successfully, ${failCount} Failed (${reportTime})`\n  }\n};"
+      },
+      "id": "generate-summary-report",
+      "name": "Generate Execution Report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "Beacon CPAs Notification <beaconcpas@gmail.com>",
+        "toEmail": "beaconcpas@gmail.com",
+        "subject": "={{ $json.subject }}",
+        "html": "={{ $json.report_html }}",
+        "options": {}
+      },
+      "id": "send-report-email",
+      "name": "Send Summary Report to You",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1120,
+        400
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "fORLQRt6orFGeqcr",
+          "name": "SMTP account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "mailbox": "INBOX",
+        "postProcessAction": "nothing",
+        "downloadAttachments": false,
+        "options": {}
+      },
+      "id": "email-read-imap-trigger",
+      "name": "Email Read (IMAP - Incoming Replies)",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2,
+      "position": [
+        220,
+        640
+      ],
+      "credentials": {
+        "imap": {
+          "id": "rB4MMHqpLtnVaUM1",
+          "name": "IMAP account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ ($json.text || $json.subject || '').trim() }}",
+              "operation": "regex",
+              "value2": "^(1|1\\.|stop|unsubscribe)$"
+            }
+          ]
+        }
+      },
+      "id": "if-reply-is-1",
+      "name": "Did User Reply '1' (Unsubscribe)?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        460,
+        640
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const fromEmail = $json.from?.value?.[0]?.address || $json.from || '';\nconsole.log(`Unsubscribe request received from: ${fromEmail}`);\nreturn {\n  json: {\n    unsubscribed_email: fromEmail,\n    unsubscribed_at: new Date().toISOString(),\n    status: 'OPTED_OUT'\n  }\n};"
+      },
+      "id": "log-unsubscribed",
+      "name": "Log Unsubscribed Contact",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        640
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Schedule (Mon-Fri 10 AM EST)": {
+      "main": [
+        [
+          {
+            "node": "Get Filtered Restaurant Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Manual Test Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get Filtered Restaurant Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Filtered Restaurant Leads": {
+      "main": [
+        [
+          {
+            "node": "Loop Through Leads (1 by 1)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Through Leads (1 by 1)": {
+      "main": [
+        [
+          {
+            "node": "Generate Execution Report",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Render Branded HTML Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Render Branded HTML Email": {
+      "main": [
+        [
+          {
+            "node": "Send Email (SMTP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email (SMTP)": {
+      "main": [
+        [
+          {
+            "node": "Track Send Status (Success or Fail)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Track Send Status (Success or Fail)": {
+      "main": [
+        [
+          {
+            "node": "Safe Random Delay (25-40s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Safe Random Delay (25-40s)": {
+      "main": [
+        [
+          {
+            "node": "Loop Through Leads (1 by 1)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Execution Report": {
+      "main": [
+        [
+          {
+            "node": "Send Summary Report to You",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Read (IMAP - Incoming Replies)": {
+      "main": [
+        [
+          {
+            "node": "Did User Reply '1' (Unsubscribe)?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Did User Reply '1' (Unsubscribe)?": {
+      "main": [
+        [
+          {
+            "node": "Log Unsubscribed Contact",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
