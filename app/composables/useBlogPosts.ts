@@ -21,6 +21,373 @@ export interface BlogPost {
 export const useBlogPosts = () => {
   const posts: BlogPost[] = [
     {
+      slug: 'business-travel-tax-deductions-irs-274d-guide',
+      title: 'Before You Book Your Next Business Trip: How to Maximize Travel Tax Deductions & Survive an IRS Audit',
+      subtitle: 'Learn how proactive tax planning—including domestic vs. international travel rules, the 7-day and 25% exceptions, IRC Section 274(d) documentation, and S-Corp accountable plans—protects your deductions.',
+      category: 'Tax Strategy & Audit Defense',
+      date: 'December 8, 2026',
+      dateIso: '2026-12-08T08:00:00+00:00',
+      readTime: '9 min read',
+      author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
+      image: '/images/business-travel-tax-deductions-2026.webp',
+      excerpt: 'Combining business and personal travel can yield substantial tax savings when structured before you book. Discover the four IRS international travel exceptions, Section 274(d) recordkeeping rules, and S-Corp accountable plan best practices.',
+      metaTitle: 'Business Travel Tax Deductions & IRS Section 274(d) Guide | Hamdan Tax',
+      metaDescription: 'Maximize business travel tax deductions before you book. Complete CPA guide to combining business and personal travel, 7-day & 25% IRS rules, Section 274(d) substantiation & S-Corp accountable plans.',
+      keywords: [
+        'business travel tax deductions',
+        'combine business and personal travel IRS',
+        'IRC Section 274(d) substantiation',
+        'international business travel 7 day rule',
+        '25 percent international travel rule IRS',
+        'S-Corp accountable plan travel reimbursement',
+        'business meals 50 percent deduction limit',
+        'foreign conference tax deduction rules',
+        'IRS audit business travel documentation',
+        'Beacon CPAs & Tax Consultants',
+        'Hamdan Tax CPA advisory'
+      ],
+      keyTakeaways: [
+        'Understanding IRS travel rules before you book—rather than at tax filing time—allows you to legally structure domestic or international trips to maximize airfare and lodging deductions.',
+        'For international trips, four federal exceptions (7-Day Rule, Less-Than-25% Rule, Lack-of-Control Exception, and Vacation Exception) can let you deduct 100% of qualifying round-trip airfare without allocation.',
+        'A credit card statement or receipt alone is never enough; IRC Section 274(d) strictly requires contemporaneous proof of amount, dates, destination, and business purpose.',
+        'S-Corporation shareholder-employees should reimburse travel expenses through a formal IRS-compliant Accountable Plan rather than paying ad hoc at year-end.',
+        'Travel costs for an accompanying spouse or children are strictly nondeductible unless they independently meet statutory business requirements.'
+      ],
+      faqs: [
+        {
+          question: 'Can I deduct 100% of my airfare if I add personal vacation days to a business trip?',
+          answer: 'For domestic US trips where the primary purpose is business, round-trip transportation to and from the business destination is generally 100% deductible even if you stay extra personal days (though personal lodging and meals remain nondeductible). For international trips, you must qualify under one of four IRS exceptions—such as the 7-day rule or keeping personal time under 25% of total foreign travel days—to deduct 100% of airfare.'
+        },
+        {
+          question: 'Do weekends between business meetings count as business days or personal days?',
+          answer: 'Under federal tax regulations, reasonably necessary intervening weekends between legitimate business commitments—such as Saturday and Sunday between Friday and Monday meetings—qualify as business days, even if you spend part of the weekend sightseeing.'
+        },
+        {
+          question: 'Why isn’t a receipt or credit card statement enough to prove a travel deduction to the IRS?',
+          answer: 'A receipt only proves that money was spent; it does not prove why the expense was incurred or how it directly relates to your trade or business. Under IRC Section 274(d), travel deductions can be completely disallowed during an IRS examination unless you substantiate amount, dates, destination, and specific business purpose.'
+        },
+        {
+          question: 'How should an S-Corporation reimburse shareholder-employees for business travel?',
+          answer: 'An S-Corporation should adopt a written Accountable Plan requiring (1) a clear business connection, (2) adequate documentation submitted within a reasonable period, and (3) return of any excess reimbursement. Compliant reimbursements are deductible by the corporation and tax-free (non-W-2) to the owner.'
+        },
+        {
+          question: 'Can I deduct my spouse’s or children’s airfare if they join me on a business trip?',
+          answer: 'Generally, no. Additional airfare, meals, and extra lodging costs attributable to an accompanying spouse or family member are nondeductible personal expenses unless the individual is an employee of the business traveling for a bona fide business purpose.'
+        }
+      ],
+      content: [
+        'Whether you are planning to attend a professional conference in Europe, meet suppliers in Asia, explore opportunities in Latin America, or visit a client in another state, combining business and personal travel can deliver substantial tax benefits when planned before you book.',
+        'Federal tax regulations distinguish carefully between domestic and international travel, offering four key international exceptions alongside strict IRC Section 274(d) substantiation rules.',
+        'At Beacon CPAs & Tax Consultants, our team of CPAs, EAs, and Tax Attorneys helps business owners structure travel itineraries, S-Corp accountable plans, and audit-ready documentation before tickets are purchased.'
+      ],
+      htmlContent: `
+        <div class="space-y-8">
+          <p class="text-xl font-medium text-slate-800 dark:text-slate-200 leading-relaxed">
+            Planning to attend an industry conference in Europe, meet suppliers in Asia, explore partnerships in Latin America, or visit a client in another state? Extending a legitimate business trip by a few days to enjoy the destination with family is not automatically a problem from a tax perspective—when properly planned and documented, the tax benefits can be substantial.
+          </p>
+
+          <p>
+            The key is understanding the IRS rules <strong>before you book your trip</strong>, not months later when your accountant prepares your income tax return.
+          </p>
+
+          <h2 id="combine-business-personal" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Can You Combine Business and Personal Travel?
+          </h2>
+
+          <p>
+            <strong>Yes.</strong> The Internal Revenue Code recognizes that a legitimate business trip may include personal activities. Depending on the structure of your itinerary, you may be entitled to deduct your entire round-trip airfare even if part of your trip is spent on vacation—though domestic and international travel follow different rules:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 font-bold flex items-center justify-center mb-3">US</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Domestic US Travel Rules</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                When the <strong>primary purpose</strong> of a domestic trip is business, transportation costs to and from the business destination are generally 100% deductible. Expenses tied strictly to personal days remain nondeductible.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-sky-500/30 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 font-bold flex items-center justify-center mb-3">INTL</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">International Travel Rules</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Foreign travel is subject to stricter allocation rules—meaning you may have to prorate airfare between business and personal days <strong>unless</strong> your trip qualifies under one of four federal exceptions.
+              </p>
+            </div>
+          </div>
+
+          <h2 id="four-international-rules" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Four International Travel Rules Every Business Owner Should Know
+          </h2>
+
+          <p>
+            Federal tax regulations provide four exceptions that may allow you to deduct <strong>100% of otherwise qualifying round-trip international transportation</strong> without allocating it between business and personal days:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 my-6">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Rule 01</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">The Seven-Day Rule</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                If your qualifying international business trip does not exceed <strong>seven consecutive days abroad</strong>, you may avoid allocating your airfare. The day you leave the United States is excluded, while the day you return is included.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Rule 02</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">The Less-Than-25% Rule</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                For longer international trips, you may qualify for a full deduction of eligible airfare if personal activities account for <strong>less than 25%</strong> of your total foreign travel time.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Rule 03</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Lack-of-Control Exception</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                If you do not have substantial control over arranging your business trip, you may qualify for an exception to allocation requirements—most relevant to employees traveling at an employer’s direction.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Rule 04</div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">The Vacation Exception</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                If you can establish that taking a vacation was not a major consideration in deciding to undertake an otherwise legitimate business trip, you may qualify for full eligible transportation deductions even when extending your stay.
+              </p>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-500 dark:text-slate-400 italic">
+            Note: Each exception carries strict statutory requirements. None permits converting personal vacation expenses into deductible business expenses.
+          </p>
+
+          <h2 id="itinerary-example" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            How Your Itinerary Can Make a Difference (Miami to Spain Example)
+          </h2>
+
+          <p>
+            Consider a South Florida business owner traveling from Miami to Spain to meet with customers and potential business partners under the following itinerary:
+          </p>
+
+          <div class="overflow-x-auto my-6">
+            <table class="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <thead class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold">
+                <tr>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Day</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Scheduled Activity</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700 text-brand-600 dark:text-brand-400">IRS Day Classification</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Thursday</td>
+                  <td class="p-4">Departure from Miami</td>
+                  <td class="p-4 text-slate-500">Departure Day (Excluded in 7-Day Count)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Friday</td>
+                  <td class="p-4">Customer meetings</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Day (1)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Saturday</td>
+                  <td class="p-4">Intervening weekend</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Day (2)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Sunday</td>
+                  <td class="p-4">Intervening weekend</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Day (3)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Monday</td>
+                  <td class="p-4">Supplier negotiations</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Day (4)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Tuesday</td>
+                  <td class="p-4">Business development meetings</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Day (5)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Wednesday</td>
+                  <td class="p-4">Personal activities</td>
+                  <td class="p-4 text-amber-600 dark:text-amber-400 font-medium">Personal Day (1)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Thursday</td>
+                  <td class="p-4">Personal activities</td>
+                  <td class="p-4 text-amber-600 dark:text-amber-400 font-medium">Personal Day (2)</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Friday</td>
+                  <td class="p-4">Return to Miami</td>
+                  <td class="p-4 text-emerald-600 dark:text-emerald-400 font-medium">Business Travel Day</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            Under IRS regulations, reasonably necessary weekends between legitimate business commitments qualify as business days—even if you spend those days sightseeing. In this schedule, the taxpayer logs <strong>7 qualifying business days and 2 personal days</strong>, meaning personal time is approximately <strong>22.2%</strong> (under the 25% threshold).
+          </p>
+
+          <p>
+            Assuming all requirements are satisfied, the taxpayer could deduct <strong>100% of eligible round-trip airfare</strong>, along with qualifying business lodging and local transportation. Business meals generally remain subject to a <strong>50% deduction limitation</strong>, while strictly personal expenses stay nondeductible.
+          </p>
+
+          <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
+            <img
+              src="/images/irs-section-274d-travel-documentation.webp"
+              alt="Accounting calculator and tax documentation setup for IRC Section 274(d) business travel substantiation"
+              class="w-full h-80 sm:h-96 object-cover"
+              loading="lazy"
+            />
+            <div class="p-4 bg-slate-50 dark:bg-slate-900 text-xs text-center text-slate-500 italic">
+              Under IRC Section 274(d), receipts alone do not establish deductibility—contemporaneous records of dates, destinations, and business purpose are essential in an IRS examination.
+            </div>
+          </div>
+
+          <h2 id="section-274d-documentation" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            A Receipt Is Not Enough: IRC Section 274(d) Substantiation
+          </h2>
+
+          <p>
+            One of the costliest mistakes business owners make is assuming that a receipt, credit card statement, or payment from a business bank account automatically proves a tax deduction. <strong>It does not.</strong> A statement proves payment—it does not establish <em>why</em> the expense was incurred or how it relates to your business.
+          </p>
+
+          <p>
+            Under <strong>IRC Section 274(d)</strong>, travel expenses face strict substantiation rules. We recommend maintaining a dedicated electronic folder for every business trip containing these 10 records:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 my-6 text-sm">
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">01.</span>
+              <span>Written explanation of the business purpose created before departure.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">02.</span>
+              <span>Detailed day-by-day travel itinerary.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">03.</span>
+              <span>Meeting invitations, calendar appointments, and business emails.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">04.</span>
+              <span>Conference registrations, badges, and official agendas.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">05.</span>
+              <span>Names of individuals and organizations you met with.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">06.</span>
+              <span>Notes summarizing business discussions, decisions, and follow-ups.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">07.</span>
+              <span>Airline tickets, hotel invoices, transportation, and meal receipts.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">08.</span>
+              <span>Comparable airfare quotes when personal extensions or side trips occur.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">09.</span>
+              <span>Clear separation of business and personal expenditures.</span>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+              <span class="text-brand-500 font-bold">10.</span>
+              <span>Completed expense report submitted promptly upon return.</span>
+            </div>
+          </div>
+
+          <h2 id="accountable-plan-reimbursement" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Is Your S-Corp Reimbursing You Properly?
+          </h2>
+
+          <p>
+            For owners operating through a corporation—particularly an <strong>S-Corporation</strong>—how travel expenses are paid or reimbursed matters enormously. A properly established <strong>Accountable Plan</strong> allows your corporation to reimburse qualifying business travel incurred by shareholder-employees tax-free without treating reimbursements as taxable W-2 wages, provided three rules are met:
+          </p>
+
+          <ul class="space-y-3 my-4 list-none pl-0 text-sm sm:text-base">
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+              <span><strong>Business Connection:</strong> Expenses must be incurred while performing services for the company.</span>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+              <span><strong>Timely Substantiation:</strong> Adequate documentation must be submitted within a reasonable period.</span>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+              <span><strong>Return of Excess:</strong> Any advance or excess reimbursement must be returned promptly.</span>
+            </li>
+          </ul>
+
+          <h2 id="family-and-conferences" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Traveling With Family or Attending Foreign Conferences
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Spouse &amp; Children Accompanying You</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Bringing your family is completely permitted, but their airfare, meals, extra accommodation charges, and personal costs are <strong>not deductible</strong> unless they independently satisfy statutory business-purpose rules (such as being bona fide employees on business duty).
+              </p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Conferences Outside North America</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Conventions held outside the North American area carry extra IRS scrutiny. You must establish both the direct relationship to your business and why it was reasonable to hold the event abroad—keep full agendas, sponsor details, and attendance proof.
+              </p>
+            </div>
+          </div>
+
+          <div class="my-10 p-8 rounded-3xl bg-gradient-to-br from-brand-900 via-slate-900 to-sky-950 text-white shadow-2xl border border-brand-500/30">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-300">Pre-Travel CPA Tax Planning</span>
+                <h3 class="text-2xl font-black text-white mt-1">Before You Book Your Next Business Trip, Talk to Us</h3>
+                <p class="text-sm text-slate-300 mt-2 max-w-xl leading-relaxed">
+                  At Beacon CPAs &amp; Tax Consultants, our CPAs, EAs, and Tax Attorneys help you structure itineraries around legitimate business commitments, set up S-Corp accountable plans, and protect your travel deductions before you purchase your ticket.
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-200">
+                  <a href="tel:+18332558291" class="hover:text-brand-300 transition no-underline text-slate-200">📞 Call / WhatsApp: 833-255-8291</a>
+                  <span>•</span>
+                  <a href="https://hamdantax.com" class="hover:text-brand-300 transition no-underline text-slate-200">🌐 hamdantax.com</a>
+                  <span>•</span>
+                  <span>📍 Hallandale Beach, FL &amp; Nationwide</span>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                <a
+                  href="https://wa.me/18332558291"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  💬 Chat with Beacon CPAs
+                </a>
+                <a
+                  href="/contact-us"
+                  class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-500 to-sky-500 hover:from-brand-600 hover:to-sky-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  Schedule Tax Review
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 p-5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            <strong>Disclaimer:</strong> This article is provided for general informational purposes only and does not constitute formal legal, tax, or financial advice. Tax rules and deduction limits depend on your entity structure and specific facts. Consult a licensed Certified Public Accountant, Enrolled Agent, or Tax Attorney before acting on any tax strategy.
+          </div>
+        </div>
+      `
+    },
+    {
       slug: 'advantages-of-scorp-status-vs-smllc-entity-2027',
       title: 'Advantages of S-Corp Status vs. Your SMLLC Entity in 2027',
       subtitle: 'When should a profitable Single-Member LLC (SMLLC) elect S-Corporation tax status with the IRS? Learn how splitting W-2 salary and owner distributions can save over $11,200 a year.',
