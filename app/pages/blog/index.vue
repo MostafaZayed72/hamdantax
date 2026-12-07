@@ -30,16 +30,16 @@
 
     <!-- شبكة المقالات 3D Grid -->
     <section ref="articlesSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <article
           v-for="(post, index) in paginatedPosts"
           :key="post.slug"
           class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl hover:shadow-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 flex flex-col group"
           data-aos="fade-up"
-          :data-aos-delay="(index % 2) * 100"
+          :data-aos-delay="(index % 3) * 100"
         >
           <!-- صورة المقال -->
-          <div class="relative h-60 overflow-hidden bg-slate-800">
+          <div class="relative h-56 overflow-hidden bg-slate-800">
             <img
               :src="post.image"
               :alt="post.title"
@@ -57,15 +57,15 @@
           </div>
 
           <!-- تفاصيل المقال -->
-          <div class="p-8 flex-1 flex flex-col justify-between space-y-6">
+          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
             <div class="space-y-3">
               <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold">
                 {{ post.date }} • By {{ post.author }}
               </div>
-              <h2 class="text-2xl font-black text-slate-900 dark:text-white group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors leading-snug">
+              <h2 class="text-xl font-black text-slate-900 dark:text-white group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors leading-snug">
                 <NuxtLink :to="`/blog/${post.slug}`">{{ post.title }}</NuxtLink>
               </h2>
-              <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+              <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed line-clamp-3">
                 {{ post.excerpt }}
               </p>
             </div>
@@ -88,7 +88,7 @@
         <p class="text-lg">No articles found matching "{{ searchQuery }}".</p>
       </div>
 
-      <!-- شريط الترقيم Pagination (١٠ مقالات في كل صفحة) -->
+      <!-- شريط الترقيم Pagination (١٢ مقالة في كل صفحة) -->
       <nav
         v-if="filteredPosts.length > 0"
         aria-label="Blog Pagination"
@@ -155,7 +155,7 @@ const { posts } = useBlogPosts()
 const route = useRoute()
 const router = useRouter()
 
-const ITEMS_PER_PAGE = 10
+const ITEMS_PER_PAGE = 12
 const searchQuery = ref('')
 const articlesSection = ref<HTMLElement | null>(null)
 
