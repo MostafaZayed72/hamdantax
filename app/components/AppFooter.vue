@@ -60,6 +60,16 @@
                 <span class="text-brand-400">›</span> Contact Us
               </NuxtLink>
             </li>
+            <li>
+              <NuxtLink to="/privacy-policy" class="hover:text-brand-400 transition flex items-center gap-2">
+                <span class="text-brand-400">›</span> Privacy Policy
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/terms-and-conditions" class="hover:text-brand-400 transition flex items-center gap-2">
+                <span class="text-brand-400">›</span> Terms &amp; Conditions
+              </NuxtLink>
+            </li>
           </ul>
         </div>
 
@@ -117,10 +127,14 @@
         </div>
       </div>
 
-      <!-- حقوق الملكية -->
+      <!-- حقوق الملكية والروابط القانونية -->
       <div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <span>Copyright © 2026 Hamdan Tax & Associates. All rights reserved.</span>
-        <span>Built with Nuxt 4 & Tailwind CSS</span>
+        <span>Copyright © 2026 Beacon CPA's &amp; Tax Consultants | Hamdan Tax &amp; Associates. All rights reserved.</span>
+        <div class="flex items-center gap-4">
+          <NuxtLink to="/privacy-policy" class="text-slate-400 hover:text-brand-400 transition">Privacy Policy</NuxtLink>
+          <span class="text-slate-700">•</span>
+          <NuxtLink to="/terms-and-conditions" class="text-slate-400 hover:text-brand-400 transition">Terms &amp; Conditions</NuxtLink>
+        </div>
       </div>
     </div>
   </footer>
