@@ -77,6 +77,36 @@
         ></textarea>
       </div>
 
+      <!-- Optional TCPA-Compliant SMS Opt-In Consent -->
+      <div class="flex items-start gap-3 pt-1">
+        <input
+          id="sms-consent-checkbox"
+          v-model="form.smsConsent"
+          type="checkbox"
+          :required="false"
+          class="mt-1 h-4 w-4 shrink-0 rounded border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 text-brand-500 focus:ring-2 focus:ring-brand-500/30 cursor-pointer"
+        />
+        <label
+          for="sms-consent-checkbox"
+          class="text-xs sm:text-sm text-[#64748b] dark:text-slate-400 leading-relaxed cursor-pointer select-none"
+        >
+          I agree to receive informational and promotional SMS text messages from Beacon CPA's &amp; Tax Consultants regarding tax updates, reminders, and consultations. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. View our
+          <NuxtLink
+            to="/privacy-policy"
+            class="text-brand-600 dark:text-brand-400 underline hover:text-brand-700 dark:hover:text-brand-300 font-medium"
+          >Privacy Policy</NuxtLink>
+          and
+          <NuxtLink
+            to="/terms-and-conditions"
+            class="text-brand-600 dark:text-brand-400 underline hover:text-brand-700 dark:hover:text-brand-300 font-medium"
+          >Terms &amp; Conditions</NuxtLink>.
+        </label>
+      </div>
+
+      <p v-if="errorMessage" class="text-xs sm:text-sm text-rose-600 dark:text-rose-400 font-medium">
+        {{ errorMessage }}
+      </p>
+
       <button
         type="submit"
         :disabled="submitting"
@@ -98,7 +128,8 @@ const form = ref({
   email: '',
   phone: '',
   service: 'Tax Return Preparation',
-  message: ''
+  message: '',
+  smsConsent: false
 })
 
 const submitting = ref(false)
@@ -109,15 +140,25 @@ const handleSubmit = async () => {
   submitting.value = true
   errorMessage.value = ''
 
+  const submissionPayload = {
+    name: form.value.name,
+    email: form.value.email,
+    phone: form.value.phone,
+    service: form.value.service,
+    message: form.value.message,
+    smsConsent: Boolean(form.value.smsConsent)
+  }
+
   try {
     if (isConfigured && client) {
       const { error } = await client.from('bookings').insert([
         {
-          name: form.value.name,
-          email: form.value.email,
-          phone: form.value.phone,
-          service: form.value.service,
-          message: form.value.message,
+          name: submissionPayload.name,
+          email: submissionPayload.email,
+          phone: submissionPayload.phone,
+          service: submissionPayload.service,
+          message: submissionPayload.message,
+          notes: `SMS Consent: ${submissionPayload.smsConsent ? 'Opted In' : 'Not Opted In'}`,
           status: 'pending'
         }
       ])
@@ -133,7 +174,8 @@ const handleSubmit = async () => {
       email: '',
       phone: '',
       service: 'Tax Return Preparation',
-      message: ''
+      message: '',
+      smsConsent: false
     }
     setTimeout(() => {
       submitted.value = false
