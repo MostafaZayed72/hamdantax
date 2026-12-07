@@ -1663,7 +1663,7 @@ export const useBlogPosts = () => {
       date: 'January 22, 2026',
       readTime: '6 min read',
       author: 'Senior CPA Partner',
-      image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/understanding-tax-laws.webp',
       excerpt: 'Tax laws are constantly evolving. Staying ahead of regulatory updates ensures your business avoids costly penalties and maximizes legitimate deductions.',
       content: [
         'Tax legislation is dynamic, with continuous adjustments to deduction thresholds, corporate rates, and reporting standards at both federal and state levels.',
