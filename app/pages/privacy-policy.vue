@@ -10,7 +10,7 @@
           Privacy Policy
         </h1>
         <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-          Beacon CPA's &amp; Tax Consultants (<span class="font-semibold text-slate-800 dark:text-slate-200">beaconcpa.net</span>) is committed to safeguarding your personal, business, and financial information.
+          Hamdan &amp; Associates Inc. / Beacon CPA's &amp; Tax Consultants (<span class="font-semibold text-slate-800 dark:text-slate-200">hamdantax.com</span>) is committed to safeguarding your personal, business, and financial information.
         </p>
         <div class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 px-4 py-1.5 rounded-full border border-slate-200 dark:border-slate-800">
           <span>Effective Date: December 7, 2026</span>
@@ -28,7 +28,7 @@
             Information We Collect
           </h2>
           <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-            When you visit <strong>beaconcpa.net</strong> or submit an inquiry through our website contact, consultation, or newsletter forms, we may collect personal and business information that you voluntarily provide, including:
+            When you visit <strong>hamdantax.com</strong> or submit an inquiry through our website contact, consultation, or newsletter forms, we may collect personal and business information that you voluntarily provide, including:
           </p>
           <ul class="space-y-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-none pl-0">
             <li class="flex items-start gap-2.5">
@@ -157,14 +157,14 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: "Privacy Policy | Beacon CPA's & Tax Consultants",
-  description: "Privacy Policy and SMS/Mobile Messaging Privacy compliance for Beacon CPA's & Tax Consultants (beaconcpa.net).",
-  ogTitle: "Privacy Policy | Beacon CPA's & Tax Consultants",
-  ogDescription: "Learn how Beacon CPA's & Tax Consultants protects your personal, financial, and SMS opt-in privacy.",
+  title: "Privacy Policy | Hamdan & Associates Inc. - Beacon CPA's & Tax Consultants",
+  description: "Privacy Policy and SMS/Mobile Messaging Privacy compliance for Hamdan & Associates Inc. / Beacon CPA's & Tax Consultants (hamdantax.com).",
+  ogTitle: "Privacy Policy | Hamdan & Associates Inc. - Beacon CPA's & Tax Consultants",
+  ogDescription: "Learn how Hamdan & Associates Inc. / Beacon CPA's & Tax Consultants protects your personal, financial, and SMS opt-in privacy.",
   ogType: 'website'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://beaconcpa.net/privacy-policy' }]
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/privacy-policy' }]
 })
 </script>

@@ -10,7 +10,7 @@
           Terms &amp; Conditions
         </h1>
         <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-          Please read these Terms &amp; Conditions carefully before using <span class="font-semibold text-slate-800 dark:text-slate-200">beaconcpa.net</span> or opting in to communications from Beacon CPA's &amp; Tax Consultants.
+          Please read these Terms &amp; Conditions carefully before using <span class="font-semibold text-slate-800 dark:text-slate-200">hamdantax.com</span> or opting in to communications from Hamdan &amp; Associates Inc. / Beacon CPA's &amp; Tax Consultants.
         </p>
         <div class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 px-4 py-1.5 rounded-full border border-slate-200 dark:border-slate-800">
           <span>Effective Date: December 7, 2026</span>
@@ -28,7 +28,7 @@
             Acceptance of Terms
           </h2>
           <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-            By accessing or using this website operated by <strong>Beacon CPA's &amp; Tax Consultants</strong> (<strong>beaconcpa.net</strong>), you agree to be bound by these Terms &amp; Conditions and our
+            By accessing or using this website operated by <strong>Hamdan &amp; Associates Inc. / Beacon CPA's &amp; Tax Consultants</strong> (<strong>hamdantax.com</strong>), you agree to be bound by these Terms &amp; Conditions and our
             <NuxtLink to="/privacy-policy" class="text-brand-600 dark:text-brand-400 font-semibold hover:underline">Privacy Policy</NuxtLink>.
             If you do not agree with any part of these terms, please discontinue use of this website.
           </p>
@@ -143,14 +143,14 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: "Terms & Conditions | Beacon CPA's & Tax Consultants",
-  description: "Terms & Conditions and SMS Text Messaging Terms for Beacon CPA's & Tax Consultants (beaconcpa.net).",
-  ogTitle: "Terms & Conditions | Beacon CPA's & Tax Consultants",
-  ogDescription: "Website Terms of Service, CPA engagement notice, and SMS Text Messaging Terms & Conditions for Beacon CPA's & Tax Consultants.",
+  title: "Terms & Conditions | Hamdan & Associates Inc. - Beacon CPA's & Tax Consultants",
+  description: "Terms & Conditions and SMS Text Messaging Terms for Hamdan & Associates Inc. / Beacon CPA's & Tax Consultants (hamdantax.com).",
+  ogTitle: "Terms & Conditions | Hamdan & Associates Inc. - Beacon CPA's & Tax Consultants",
+  ogDescription: "Website Terms of Service, CPA engagement notice, and SMS Text Messaging Terms & Conditions for Hamdan & Associates Inc. / Beacon CPA's & Tax Consultants.",
   ogType: 'website'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://beaconcpa.net/terms-and-conditions' }]
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/terms-and-conditions' }]
 })
 </script>
