@@ -50,6 +50,7 @@ export default defineNuxtConfig({
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'google-site-verification', content: 'YbNwVDSAJfCdoy2fCX5dWowzgyu5ZiL5tN9l5Y3uvzk' },
         { name: 'description', content: 'Expert tax preparation, IRS representation, accounting, and financial consulting in Hallandale Beach, Florida.' },
         
         // Open Graph / Facebook / WhatsApp Meta Tags
