@@ -57,19 +57,19 @@ export default defineNuxtConfig({
         { property: 'og:site_name', content: 'Hamdan Tax' },
         { property: 'og:title', content: 'Hamdan Tax | Certified Accounting & Tax Advisory' },
         { property: 'og:description', content: 'Expert tax preparation, IRS representation, accounting, and financial consulting in Hallandale Beach, Florida.' },
-        { property: 'og:image', content: 'https://hamdantax.vercel.app/logo.png' },
-        { property: 'og:image:secure_url', content: 'https://hamdantax.vercel.app/logo.png' },
+        { property: 'og:image', content: 'https://hamdantax.com/logo.png' },
+        { property: 'og:image:secure_url', content: 'https://hamdantax.com/logo.png' },
         { property: 'og:image:type', content: 'image/png' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
         { property: 'og:image:alt', content: 'Hamdan Tax Certified Accounting & Tax Advisory' },
-        { property: 'og:url', content: 'https://hamdantax.vercel.app/' },
+        { property: 'og:url', content: 'https://hamdantax.com/' },
 
         // Twitter Card Meta Tags
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: 'Hamdan Tax | Certified Accounting & Tax Advisory' },
         { name: 'twitter:description', content: 'Expert tax preparation, IRS representation, accounting, and financial consulting in Hallandale Beach, Florida.' },
-        { name: 'twitter:image', content: 'https://hamdantax.vercel.app/logo.png' }
+        { name: 'twitter:image', content: 'https://hamdantax.com/logo.png' }
       ]
     }
   }
