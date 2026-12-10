@@ -21,6 +21,311 @@ export interface BlogPost {
 export const useBlogPosts = () => {
   const posts: BlogPost[] = [
     {
+      slug: 'year-end-tax-planning-before-december-31-irc-179-448-audit-readiness',
+      title: 'Year-End Tax Planning Before December 31: A Practical CPA Guide for Business Owners (IRC § 179, § 448 & Audit Readiness)',
+      subtitle: 'Execute Section 179 placed-in-service rules, POS & 1099-K/DR-15 reconciliations, Cash vs. Accrual timing under IRC § 448, and § 199A QBI reviews before midnight on December 31.',
+      category: 'Tax Planning & Compliance',
+      date: 'December 10, 2026',
+      dateIso: '2026-12-10T08:00:00+00:00',
+      readTime: '9 min read',
+      author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
+      image: '/images/south-florida-year-end-tax-2026.webp',
+      excerpt: 'Proactive year-end tax planning in South Florida requires acting before December 31. Learn how IRC § 179 placed-in-service rules, Form 1099-K & DR-15 reconciliation, IRC § 448 timing, and § 199A QBI planning protect your 2026 cash flow.',
+      metaTitle: 'Year-End Tax Planning Before Dec 31 (IRC § 179, § 448 & Audit Guide) | Hamdan Tax',
+      metaDescription: 'South Florida CPA guide to year-end tax planning before Dec 31: IRC § 179 & § 168(k) placed-in-service rules, Form 1099-K & Florida DR-15 reconciliation, § 448 timing, § 199A QBI & W-9 audit readiness.',
+      keywords: [
+        'year-end tax planning before December 31',
+        'IRC Section 179 placed in service rule',
+        'IRC Section 448 cash vs accrual',
+        'Florida DR-15 sales tax reconciliation',
+        'Form 1099-K gross receipts reconciliation',
+        'FDOR Form DR-840 audit prevention',
+        'IRC Section 199A QBI deduction',
+        'South Florida CPA year-end tax guide',
+        '1099-NEC W-9 compliance checklist',
+        'Beacon CPAs & Tax Consultants',
+        'Hamdan & Associates Inc Hallandale Beach'
+      ],
+      keyTakeaways: [
+        'Proactive year-end tax planning must occur before midnight on December 31; once January 1 arrives, most operational tax elections and timing moves for 2026 permanently close.',
+        'Under IRC § 179 and § 168(k) bonus depreciation, equipment must be delivered, installed, and placed in service on or before December 31—signing a purchase order or paying a deposit is not enough.',
+        'Reconciling POS totals, Form 1099-K processor reports, Form 941 payroll, and Florida DR-15 sales tax returns prevents automated IRS and FDOR (Form DR-840) audit notices.',
+        'Cash-basis and accrual-basis taxpayers under IRC § 448 have distinct year-end levers, including expense acceleration, constructive-receipt billing review, and 2½-month accrued bonus rules.',
+        'Collecting signed Form W-9s for 1099-NEC contractors ($600+) and updating fixed asset schedules before closing 2026 books keeps your business audit-ready.'
+      ],
+      faqs: [
+        {
+          question: 'Why does the "placed in service" date matter more than the invoice date for IRC § 179?',
+          answer: 'Under IRC § 179 and § 168(k) bonus depreciation, an asset only qualifies for a 2026 deduction if it is physically delivered, installed, and ready for its intended business use on or before December 31, 2026. If supply-chain or installation delays push delivery into January, the write-off shifts to 2027.'
+        },
+        {
+          question: 'How do Form 1099-K and Florida Form DR-15 discrepancies trigger audits?',
+          answer: 'Payment processors report gross card and digital wallet volume on Form 1099-K before deducting refunds, chargebacks, tips, or fees. Likewise, the Florida Department of Revenue compares gross sales on DR-15 returns against federal income tax gross receipts—unreconciled gaps frequently trigger FDOR audit notices (Form DR-840).'
+        },
+        {
+          question: 'Can cash-basis businesses defer December income by holding customer checks until January?',
+          answer: 'No. Under the IRS constructive receipt doctrine, checks physically received in December count as 2026 taxable income even if you wait until January to deposit them. However, invoices issued in late December that are collected in January generally defer revenue into 2027.'
+        },
+        {
+          question: 'When are year-end accrued employee bonuses deductible for accrual-basis taxpayers?',
+          answer: 'Under IRC § 404 and § 461, accrued employee bonuses can generally be deducted in 2026 if the obligation is fixed and determinable by December 31 and actually paid within 2½ months after year-end—provided they are not owed to controlling shareholders subject to related-party rules under IRC § 267.'
+        },
+        {
+          question: 'Which vendor and contractor records should be finalized before closing 2026 books?',
+          answer: 'Collect signed Form W-9s from all independent contractors and unincorporated service providers paid $600 or more during 2026 so January Form 1099-NEC filings avoid IRS backup withholding or late-filing penalties, and finalize all Accountable Plan reimbursements (IRC § 274(d)) and fixed asset serial-number logs.'
+        }
+      ],
+      content: [
+        'As December 31 approaches, business owners across South Florida—including Miami-Dade, Broward, and Palm Beach—enter a critical decision window that directly shapes their 2026 federal and state tax liabilities.',
+        'Unlike spring tax preparation after records are locked, proactive year-end tax planning requires executing specific Section 179 purchases, POS and DR-15 reconciliations, IRC § 448 timing moves, and § 199A QBI reviews before midnight on December 31.',
+        'At Beacon CPAs & Tax Consultants (Hamdan & Associates Inc), our CPAs help hospitality groups, retail businesses, medical practices, and service firms protect cash flow and stay audit-ready.'
+      ],
+      htmlContent: `
+        <div class="space-y-8">
+          <p class="text-xl font-medium text-slate-800 dark:text-slate-200 leading-relaxed">
+            As December 31 approaches, business owners across South Florida—including <strong>Miami-Dade, Broward, and Palm Beach</strong>—enter a critical decision window that directly shapes their 2026 federal and state tax liabilities. Unlike routine tax preparation, which happens in the spring after financial records are locked, <strong>proactive year-end tax planning</strong> requires executing specific transactions, elections, and reconciliations before the calendar year closes at midnight on December 31.
+          </p>
+
+          <p>
+            Whether you operate a hospitality group, multi-location retail business, medical practice, or growing service company, waiting until filing season often eliminates legal opportunities to defer taxable income, accelerate capital deductions, and resolve compliance discrepancies before they draw regulatory scrutiny.
+          </p>
+
+          <h2 id="key-year-end-priorities" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Key Year-End Priorities Before December 31
+          </h2>
+
+          <div class="overflow-x-auto my-6">
+            <table class="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <thead class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold">
+                <tr>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Strategy Area</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Relevant Tax Rule / Form</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700">Action Deadline</th>
+                  <th class="p-4 border-b border-slate-200 dark:border-slate-700 text-brand-600 dark:text-brand-400">Primary Financial Impact</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Equipment &amp; Asset Purchases</td>
+                  <td class="p-4">IRC § 179 &amp; Bonus Depreciation</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Placed in service by Dec 31</td>
+                  <td class="p-4">Immediate write-off of qualifying capital assets</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Income &amp; Expense Timing</td>
+                  <td class="p-4">IRC § 448 / Cash vs. Accrual</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Dec 31</td>
+                  <td class="p-4">Smooths 2026 taxable income and preserves working capital</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Revenue &amp; POS Reconciliation</td>
+                  <td class="p-4">Form 1099-K, DR-15 &amp; W-2/941</td>
+                  <td class="p-4 font-semibold">Prior to year-end close</td>
+                  <td class="p-4">Prevents automated IRS and Florida DOR audit flags</td>
+                </tr>
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-850 transition">
+                  <td class="p-4 font-semibold text-slate-900 dark:text-white">Owner Compensation &amp; Entity Review</td>
+                  <td class="p-4">S-Corp Reasonable Comp / § 199A</td>
+                  <td class="p-4 text-rose-600 dark:text-rose-400 font-semibold">Final payroll run of 2026</td>
+                  <td class="p-4">Optimizes payroll taxes and QBI deduction</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="capital-purchases-section-179" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            1. Evaluate Capital Purchases and "Placed-in-Service" Rules (IRC § 179 &amp; § 168(k))
+          </h2>
+
+          <p>
+            One of the most effective year-end levers for profitable businesses is accelerating planned capital expenditures—such as commercial kitchen equipment, point-of-sale (POS) hardware, computer systems, office furniture, and qualifying business vehicles.
+          </p>
+
+          <div class="p-6 rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 border-l-4 border-amber-500 my-6 space-y-3">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Why "Placed in Service" Matters More Than the Invoice Date</h3>
+            <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              Under Internal Revenue Code (IRC) Section 179 and bonus depreciation rules (IRC § 168(k)), signing a purchase order or paying a deposit in December does not automatically qualify an asset for a 2026 deduction. To claim the deduction on your 2026 return, the asset must be <strong>delivered, installed, and ready for its intended business use</strong> on or before December 31.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300 list-none pl-0">
+              <li>• <strong>Practical Checkpoint:</strong> If supply-chain or installation delays push delivery into January, the deduction shifts to the 2027 tax year.</li>
+              <li>• <strong>Cash Flow Discipline:</strong> Never purchase unnecessary equipment solely for a tax write-off. A deduction reduces taxable income by a percentage—it does not reimburse 100% of the cash spent.</li>
+            </ul>
+          </div>
+
+          <h2 id="reconcile-pos-1099k-dr15" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            2. Reconcile POS Reports, Form 1099-K, Payroll, and Sales Tax Returns
+          </h2>
+
+          <p>
+            For restaurants, retailers, and high-transaction businesses in Florida, year-end reconciliation is both a tax-saving exercise and a primary defense against state and federal audits. Taxing authorities cross-check third-party payment processor data against your tax returns automatically:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 my-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 font-bold flex items-center justify-center mb-3">01</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Form 1099-K vs. Gross Receipts</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Payment processors report gross card and digital wallet volume—often before deducting refunds, chargebacks, tips, or processing fees. Documenting these adjustments prevents reported revenue from looking understated.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-500 font-bold flex items-center justify-center mb-3">02</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Florida Sales &amp; Use Tax (DR-15)</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Discrepancies between gross sales reported on monthly or quarterly DR-15 filings and gross receipts on federal returns frequently trigger <strong>Florida Department of Revenue (FDOR)</strong> audit notices (Form DR-840).
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 font-bold flex items-center justify-center mb-3">03</div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white mb-2">Payroll Reconciliation (941 / W-2)</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                Verify that fourth-quarter payroll filings (Form 941) align with annual W-2 totals, officer compensation, and employee tip reporting before January forms are issued.
+              </p>
+            </div>
+          </div>
+
+          <div class="my-8 rounded-3xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800">
+            <img
+              src="/images/irc-179-448-audit-readiness-2026.webp"
+              alt="IRS Form 1040, financial calculator, laptop, and year-end tax planning workspace without people"
+              class="w-full h-80 sm:h-96 object-cover"
+              loading="lazy"
+            />
+            <div class="p-4 bg-slate-50 dark:bg-slate-900 text-xs text-center text-slate-500 italic">
+              Aligning POS records, Form 1099-K reporting, payroll filings, and fixed asset schedules before December 31 keeps your books audit-ready.
+            </div>
+          </div>
+
+          <h2 id="accounting-method-timing" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            3. Optimize Income and Expense Timing Based on Your Accounting Method (IRC § 448)
+          </h2>
+
+          <p>
+            Depending on your entity's gross receipts and accounting method (<strong>Cash vs. Accrual under IRC § 448</strong>), you have legitimate flexibility to manage when income is recognized and when expenses are deductible:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-brand-50 dark:bg-brand-950/60 text-brand-600 dark:text-brand-400">Cash-Basis Taxpayers</span>
+              <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-none pl-0">
+                <li><strong>• Accelerate Deductible Expenses:</strong> Pay outstanding vendor invoices, insurance premiums, business property taxes, and routine supply orders before December 31 so the expense is captured in 2026.</li>
+                <li><strong>• Review Year-End Billing:</strong> Invoices sent in late December that are collected in January generally defer revenue into 2027 (subject to constructive receipt rules—checks received in December count as 2026 income even if deposited in January).</li>
+              </ul>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400">Accrual-Basis Taxpayers</span>
+              <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-none pl-0">
+                <li><strong>• Accrued Liabilities &amp; Bonuses:</strong> Qualifying employee bonuses may be deductible in 2026 if liability is fixed by December 31 and paid within 2½ months after year-end (IRC § 404 / § 461), unless restricted by related-party rules (IRC § 267).</li>
+                <li><strong>• Bad Debts &amp; Obsolete Inventory:</strong> Document specific uncollectible receivables and physically dispose of or write down damaged/obsolete inventory before December 31.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 id="owner-compensation-qbi" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            4. Review Owner Compensation, Retirement Contributions, and § 199A QBI
+          </h2>
+
+          <p>
+            For S-Corporation owners and pass-through entities (LLCs and partnerships), year-end adjustments directly affect both payroll taxes and eligibility for the <strong>Qualified Business Income (QBI) deduction</strong> under IRC § 199A:
+          </p>
+
+          <ul class="space-y-4 my-5 list-none pl-0">
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-brand-500 text-lg mt-0.5">✔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">S-Corp Reasonable Compensation:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  Ensure shareholder-employee W-2 wages reflect reasonable compensation before the final payroll run of December. Underpaying risks IRS reclassification of distributions, while overpaying unnecessarily increases FICA payroll taxes.
+                </span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+              <span class="text-brand-500 text-lg mt-0.5">✔</span>
+              <div>
+                <strong class="text-slate-900 dark:text-white">Employer Retirement Plan Funding:</strong>
+                <span class="text-slate-600 dark:text-slate-400 text-sm block mt-1">
+                  Establishing a qualified retirement plan (Solo 401(k), SEP IRA, or Cash Balance Plan) can substantially lower taxable income. While funding deadlines often extend to your filing due date, certain plans require formal adoption agreements executed <strong>on or before December 31</strong>.
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <h2 id="audit-readiness-checklist" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            5. Year-End Audit Readiness &amp; Documentation Checklist
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6 text-sm">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <strong class="text-slate-900 dark:text-white block mb-1">1. Separated Business &amp; Personal Accounts</strong>
+              <span class="text-slate-600 dark:text-slate-400">Reclassify or reimburse any owner draws and personal expenses paid through business cards or bank accounts.</span>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <strong class="text-slate-900 dark:text-white block mb-1">2. Accountable Plan Reimbursements</strong>
+              <span class="text-slate-600 dark:text-slate-400">Submit and reimburse employee or owner expenses (including mileage logs and IRC § 274(d) travel receipts) before December 31.</span>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <strong class="text-slate-900 dark:text-white block mb-1">3. 1099-NEC Vendor Compliance</strong>
+              <span class="text-slate-600 dark:text-slate-400">Collect signed <strong>Form W-9</strong> documents from all contractors paid $600+ during 2026 so January 1099-NEC filings proceed penalty-free.</span>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <strong class="text-slate-900 dark:text-white block mb-1">4. Fixed Asset Schedule Update</strong>
+              <span class="text-slate-600 dark:text-slate-400">Record serial numbers, purchase dates, and placed-in-service dates for every asset acquired or disposed of in 2026.</span>
+            </div>
+          </div>
+
+          <h2 id="early-cpa-guidance" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
+            Why Early CPA Guidance Matters
+          </h2>
+
+          <p>
+            Tax law rewards preparation and penalizes guesswork. Once January 1 arrives, most operational tax elections for 2026 are permanently closed—and unresolved discrepancies in sales tax, payroll, or 1099-K reporting become far more expensive to untangle during an active IRS or Florida Department of Revenue examination.
+          </p>
+
+          <div class="my-10 p-8 rounded-3xl bg-gradient-to-br from-brand-900 via-slate-900 to-sky-950 text-white shadow-2xl border border-brand-500/30">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-300">South Florida &amp; Nationwide CPA Advisory</span>
+                <h3 class="text-2xl font-black text-white mt-1">Schedule a Confidential Year-End CPA Review</h3>
+                <p class="text-sm text-slate-300 mt-2 max-w-xl leading-relaxed">
+                  Contact our team at <strong>Beacon CPA's &amp; Tax Consultants (Hamdan &amp; Associates Inc)</strong> for a comprehensive review of your 2026 financial position before December 31.
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-200">
+                  <a href="tel:+18332558291" class="hover:text-brand-300 transition no-underline text-slate-200">📞 Phone: 833-255-8291</a>
+                  <span>•</span>
+                  <span>📍 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</span>
+                  <span>•</span>
+                  <a href="https://www.hamdantax.com" class="hover:text-brand-300 transition no-underline text-slate-200">🌐 www.hamdantax.com</a>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                <a
+                  href="https://wa.me/18332558291"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  💬 Chat with Beacon CPAs
+                </a>
+                <a
+                  href="/contact-us"
+                  class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-500 to-sky-500 hover:from-brand-600 hover:to-sky-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
+                >
+                  Schedule Tax Review
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 p-5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            <strong>Disclaimer:</strong> This article is provided for general educational and informational purposes only and does not constitute formal tax, legal, or accounting advice. Tax outcomes depend on individual business facts and current statutory provisions. Consult a licensed CPA before implementing year-end tax strategies.
+          </div>
+        </div>
+      `
+    },
+    {
       slug: 'business-travel-tax-deductions-irs-274d-guide',
       title: 'Before You Book Your Next Business Trip: How to Maximize Travel Tax Deductions & Survive an IRS Audit',
       subtitle: 'Learn how proactive tax planning—including domestic vs. international travel rules, the 7-day and 25% exceptions, IRC Section 274(d) documentation, and S-Corp accountable plans—protects your deductions.',
