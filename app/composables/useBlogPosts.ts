@@ -19,7 +19,95 @@ export interface BlogPost {
 }
 
 export const useBlogPosts = () => {
-  const posts: BlogPost[] = [
+  const allPosts: BlogPost[] = [
+    {
+      slug: 'your-business-has-evolved-has-your-tax-strategy-2026',
+      title: 'Your Business Has Evolved. Has Your Tax Strategy? 5 Year-End Questions Before Dec 31',
+      subtitle: 'Why growing LLCs, S-Corps, and South Florida businesses must align their tax structure, owner compensation, and 2027 financial roadmap before year-end close.',
+      category: 'Tax Strategy & Advisory',
+      date: 'December 16, 2026',
+      dateIso: '2026-12-16T15:00:00+02:00',
+      readTime: '6 min read',
+      author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
+      image: '/images/business-evolved-tax-strategy-2026.webp',
+      excerpt: 'As business owners focus on operations and growth, tax strategy often lags behind. Before December 31, evaluate these 5 critical questions on profitability, tax liability, entity structure, and 2027 goals.',
+      metaTitle: 'Your Business Has Evolved. Has Your Tax Strategy? | Hamdan Tax CPA',
+      metaDescription: 'Evaluate 5 essential year-end tax strategy questions before December 31, 2026: profitability shifts, federal & state liability, entity structure, compensation, and 2027 alignment with Beacon CPAs.',
+      keywords: [
+        'business tax strategy 2026',
+        'year-end tax strategy checklist',
+        'align tax strategy with business growth',
+        'S-Corp vs LLC tax structure review',
+        'projected federal and state tax liability',
+        'owner compensation tax planning',
+        '2027 business tax planning',
+        'South Florida CPA tax strategist',
+        'Beacon CPAs & Tax Consultants',
+        'Hamdan & Associates Inc Hallandale Beach'
+      ],
+      keyTakeaways: [
+        'As your revenue, headcount, and margins evolve, an outdated tax strategy quietly erodes net profit through missed elections and suboptimal entity structures.',
+        'With only two weeks left before December 31, 2026, running a year-end tax projection is essential to estimate federal and state income tax liability accurately.',
+        'Effective tax planning goes far beyond chasing deductions—it aligns entity structure, owner compensation, and capital allocation with your 2027 growth and exit goals.',
+        'Reviewing your current business structure before January ensures your tax plan reflects the company you run today and the business you intend to build tomorrow.'
+      ],
+      faqs: [
+        {
+          question: 'Why should a growing business revisit its tax strategy every year?',
+          answer: 'Revenue growth, new locations, hiring, equipment investments, and changing tax laws can quickly make last year’s entity structure or compensation mix inefficient. An annual CPA review ensures your tax strategy scales alongside your profitability.'
+        },
+        {
+          question: 'What is the difference between finding deductions and strategic tax planning?',
+          answer: 'Finding deductions looks backward at receipts after the year ends. Strategic tax planning looks forward—projecting your federal and state tax liability, structuring owner compensation, timing major investments, and aligning tax decisions with your 2027 business and wealth objectives.'
+        },
+        {
+          question: 'Can we still adjust our tax position before December 31, 2026?',
+          answer: 'Yes. Before midnight on December 31, business owners can still run final S-Corp payroll adjustments, adopt qualifying retirement plans, place needed equipment in service, and execute cash or accrual timing strategies.'
+        }
+      ],
+      content: [],
+      htmlContent: `
+        <p class="lead">As business owners, it is easy to become so focused on managing operations, serving clients, and scaling revenue that you overlook a critical reality: <strong>your business has evolved, and your tax strategy may no longer fit</strong>. With just two weeks remaining before December 31, 2026, now is the decisive window to evaluate your financial position and ensure your tax plan matches your growth.</p>
+
+        <h2>Why Growth Outpaces Static Tax Plans</h2>
+        <p>Many profitable LLCs, S-Corporations, and multi-entity businesses still operate under tax assumptions made years ago when margins, payroll, and cash flow looked very different. When your company expands into new markets, adds key personnel, or experiences a shift in profitability, failing to update your tax architecture often leads to unnecessary federal and state tax exposure.</p>
+
+        <h2>5 Essential Questions to Evaluate Before December 31</h2>
+        <p>Before closing your 2026 books, sit down with your financial leadership and CPA advisor to answer these five foundational questions:</p>
+
+        <ol>
+          <li><strong>How has your profitability changed during 2026?</strong> Did higher margins, new contracts, or unexpected expenses shift your taxable income into a different bracket?</li>
+          <li><strong>What is your projected federal and state income tax liability?</strong> Guessing your April tax bill creates cash flow surprises. A year-end tax projection quantifies your exact exposure while you still have time to act.</li>
+          <li><strong>Are your current business structure and compensation arrangements still appropriate?</strong> Is your entity still optimal as a Single-Member LLC, Partnership, S-Corp, or C-Corp—and does your W-2 salary versus distribution ratio remain defensible and tax-efficient?</li>
+          <li><strong>Are there tax planning opportunities that should be evaluated before December 31?</strong> From retirement plan adoption and IRC &sect; 179 equipment placement to accountable plan reimbursements and income/expense timing, many high-impact levers expire at midnight on December 31.</li>
+          <li><strong>What are your business, investment, and financial objectives for 2027?</strong> Whether you plan to reinvest profits, expand locations, acquire assets, or prepare for a future business exit, your tax strategy should actively support those milestones.</li>
+        </ol>
+
+        <figure class="my-8">
+          <img src="/images/tax-strategy-alignment-2027.webp" alt="Strategic 2027 corporate tax planning and financial growth charts on an executive boardroom table" class="w-full rounded-2xl shadow-lg" loading="lazy" />
+          <figcaption class="text-center text-sm text-slate-500 mt-3">Aligning your year-end tax projection with long-term 2027 business and investment objectives.</figcaption>
+        </figure>
+
+        <h2>Effective Tax Planning Goes Beyond Identifying Deductions</h2>
+        <p>True tax strategy is never just a last-minute hunt for receipts. It requires a clear understanding of your current financial position, anticipating the tax consequences of major operational decisions before you make them, and aligning your tax structure with your long-term wealth and business objectives.</p>
+        <p>At <strong>Beacon CPA's &amp; Tax Consultants</strong>, we work closely with business owners across South Florida and nationwide to identify legal tax planning opportunities, evaluate alternative structures, and turn year-end compliance into measurable financial clarity.</p>
+
+        <h2>Your Tax Strategy Should Reflect Tomorrow's Business</h2>
+        <p>Your tax plan should reflect both the company you operate today and the business you intend to build in 2027 and beyond. If you have not yet reviewed your 2026 tax position, scheduling a year-end consultation now ensures you close 2026 with confidence and enter 2027 with a well-defined roadmap.</p>
+
+        <div class="my-8 p-6 sm:p-8 rounded-2xl bg-slate-900 text-white border border-brand-500/30 shadow-xl">
+          <h3 class="text-xl font-bold text-white mb-2">Schedule Your Year-End Tax Strategy Review</h3>
+          <p class="text-slate-300 mb-4">Partner with our team of CPAs, Enrolled Agents, and Tax Attorneys at <strong>Beacon CPA's &amp; Tax Consultants (Hamdan &amp; Associates Inc)</strong> before December 31.</p>
+          <ul class="space-y-2 text-slate-200 text-sm sm:text-base mb-5">
+            <li><strong>Call:</strong> <a href="tel:8332558291" class="text-brand-400 hover:underline font-semibold">833-255-8291</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/13055288029" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline font-semibold">305-528-8029</a></li>
+            <li><strong>Office:</strong> 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</li>
+            <li><strong>Website:</strong> <a href="https://www.hamdantax.com" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline font-semibold">www.hamdantax.com</a></li>
+          </ul>
+          <p class="text-xs text-slate-400 italic mb-0">Disclaimer: This article is provided for general educational and informational purposes only and does not constitute formal tax, legal, or accounting advice. Tax outcomes depend on individual business facts and current statutory provisions. Consult a licensed CPA before implementing year-end tax strategies.</p>
+        </div>
+      `
+    },
     {
       slug: 'year-end-tax-planning-before-december-31-irc-179-448-audit-readiness',
       title: 'Year-End Tax Planning Before December 31: A Comprehensive CPA Guide for South Florida Businesses in 2026',
@@ -2016,6 +2104,13 @@ export const useBlogPosts = () => {
       ]
     }
   ]
+
+  const isPostPublished = (post: BlogPost) => {
+    if (!post.dateIso) return true
+    return new Date(post.dateIso).getTime() <= Date.now()
+  }
+
+  const posts = allPosts.filter(isPostPublished)
 
   const getPostBySlug = (slug: string) => {
     return posts.find((p) => p.slug === slug)
