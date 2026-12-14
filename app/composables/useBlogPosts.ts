@@ -22,17 +22,17 @@ export const useBlogPosts = () => {
   const posts: BlogPost[] = [
     {
       slug: 'year-end-tax-planning-before-december-31-irc-179-448-audit-readiness',
-      title: 'Year-End Tax Planning Before December 31: A Practical CPA Guide for Business Owners (IRC § 179, § 448 & Audit Readiness)',
-      subtitle: 'Execute Section 179 placed-in-service rules, POS & 1099-K/DR-15 reconciliations, Cash vs. Accrual timing under IRC § 448, and § 199A QBI reviews before midnight on December 31.',
+      title: 'Year-End Tax Planning Before December 31: A Comprehensive CPA Guide for South Florida Businesses in 2026',
+      subtitle: 'Actionable December tax moves for Miami-Dade, Broward, and Palm Beach business owners—covering IRC § 179 placed-in-service rules, Form 1099-K & DR-15 alignment, § 448 timing, and the 20% § 199A QBI deduction.',
       category: 'Tax Planning & Compliance',
-      date: 'December 10, 2026',
-      dateIso: '2026-12-10T08:00:00+00:00',
+      date: 'December 14, 2026',
+      dateIso: '2026-12-14T08:00:00+00:00',
       readTime: '9 min read',
       author: 'Beacon CPAs & Tax Consultants (CPAs, EAs & Tax Attorneys)',
       image: '/images/south-florida-year-end-tax-2026.webp',
-      excerpt: 'Proactive year-end tax planning in South Florida requires acting before December 31. Learn how IRC § 179 placed-in-service rules, Form 1099-K & DR-15 reconciliation, IRC § 448 timing, and § 199A QBI planning protect your 2026 cash flow.',
-      metaTitle: 'Year-End Tax Planning Before Dec 31 (IRC § 179, § 448 & Audit Guide) | Hamdan Tax',
-      metaDescription: 'South Florida CPA guide to year-end tax planning before Dec 31: IRC § 179 & § 168(k) placed-in-service rules, Form 1099-K & Florida DR-15 reconciliation, § 448 timing, § 199A QBI & W-9 audit readiness.',
+      excerpt: 'With December 31, 2026 fast approaching, South Florida business owners enter the final window to capture Section 179 write-offs, reconcile Form 1099-K & Florida DR-15 filings, optimize Cash vs. Accrual timing, and protect the 20% QBI deduction.',
+      metaTitle: 'Year-End Tax Planning Before Dec 31: 2026 South Florida CPA Guide | Hamdan Tax',
+      metaDescription: 'Comprehensive 2026 year-end tax planning guide for South Florida businesses: IRC § 179 placed-in-service rules, Form 1099-K & Florida DR-15 reconciliation, Cash vs. Accrual § 448, S-Corp W-2 & 20% § 199A QBI.',
       keywords: [
         'year-end tax planning before December 31',
         'IRC Section 179 placed in service rule',
@@ -87,7 +87,7 @@ export const useBlogPosts = () => {
           </p>
 
           <p>
-            Whether you operate a hospitality group, multi-location retail business, medical practice, or growing service company, waiting until filing season often eliminates legal opportunities to defer taxable income, accelerate capital deductions, and resolve compliance discrepancies before they draw regulatory scrutiny.
+            Whether you operate a restaurant or hospitality group, retail storefront, medical or dental practice, construction company, e-commerce brand, or growing professional services firm, reviewing your financial position before year-end helps protect cash flow, reduce unnecessary tax exposure, and position your business cleanly for 2027.
           </p>
 
           <h2 id="key-year-end-priorities" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white pt-6 pb-2 border-b border-slate-200 dark:border-slate-800">
@@ -293,7 +293,9 @@ export const useBlogPosts = () => {
                   Contact our team at <strong>Beacon CPA's &amp; Tax Consultants (Hamdan &amp; Associates Inc)</strong> for a comprehensive review of your 2026 financial position before December 31.
                 </p>
                 <div class="mt-4 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-200">
-                  <a href="tel:+18332558291" class="hover:text-brand-300 transition no-underline text-slate-200">📞 Phone: 833-255-8291</a>
+                  <a href="tel:+18332558291" class="hover:text-brand-300 transition no-underline text-slate-200">📞 Call: 833-255-8291</a>
+                  <span>•</span>
+                  <a href="https://wa.me/13055288029" target="_blank" rel="noopener noreferrer" class="hover:text-brand-300 transition no-underline text-slate-200">💬 WhatsApp: 305-528-8029</a>
                   <span>•</span>
                   <span>📍 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</span>
                   <span>•</span>
@@ -302,12 +304,12 @@ export const useBlogPosts = () => {
               </div>
               <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
                 <a
-                  href="https://wa.me/18332558291"
+                  href="https://wa.me/13055288029"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm text-center shadow-lg transition whitespace-nowrap no-underline"
                 >
-                  💬 Chat with Beacon CPAs
+                  💬 WhatsApp 305-528-8029
                 </a>
                 <a
                   href="/contact-us"
