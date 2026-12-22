@@ -165,23 +165,40 @@ const handleSubmit = async () => {
     .filter(Boolean)
     .join(' | ')
 
+  const attributionSummary = [
+    `Source: ${sourceLabel}`,
+    `Landing: ${attr.landingPage}`,
+    attr.lastArticle ? `Last Article: ${attr.lastArticle}` : ''
+  ]
+    .filter(Boolean)
+    .join(' | ')
+
   try {
+    await $fetch('/api/contact', {
+      method: 'POST',
+      body: {
+        ...submissionPayload,
+        attribution: attributionSummary
+      }
+    })
+
+    // Best-effort backup to Supabase if active (non-blocking)
     if (isConfigured && client) {
-      const { error } = await client.from('bookings').insert([
-        {
-          name: submissionPayload.name,
-          email: submissionPayload.email,
-          phone: submissionPayload.phone,
-          service: submissionPayload.service,
-          message: submissionPayload.message,
-          notes: attributionNote,
-          status: 'pending'
-        }
-      ])
-      if (error) throw error
-    } else {
-      // محاكاة الإرسال في حال عدم ربط سوبابيس بعد
-      await new Promise((resolve) => setTimeout(resolve, 800))
+      client
+        .from('bookings')
+        .insert([
+          {
+            name: submissionPayload.name,
+            email: submissionPayload.email,
+            phone: submissionPayload.phone,
+            service: submissionPayload.service,
+            message: submissionPayload.message,
+            notes: attributionNote,
+            status: 'pending'
+          }
+        ])
+        .then(() => {})
+        .catch(() => {})
     }
 
     trackGaEvent('generate_lead', {
