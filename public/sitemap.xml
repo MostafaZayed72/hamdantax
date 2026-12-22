@@ -48,6 +48,18 @@
 
   <!-- مقالات المدونة Blog Articles -->
   <url>
+    <loc>https://hamdantax.com/blog/irs-notice-cp2000-audit-representation-guide</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://hamdantax.com/blog/1099-nec-w9-contractor-compliance-guide-2027</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://hamdantax.com/blog/your-business-has-evolved-has-your-tax-strategy-2026</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>

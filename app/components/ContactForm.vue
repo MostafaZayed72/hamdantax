@@ -121,6 +121,8 @@
 </template>
 
 <script setup lang="ts">
+import { getLeadAttribution, trackGaEvent } from '~/plugins/analytics-attribution.client'
+
 const { client, isConfigured } = useSupabase()
 
 const form = ref({
@@ -149,6 +151,20 @@ const handleSubmit = async () => {
     smsConsent: Boolean(form.value.smsConsent)
   }
 
+  const attr = getLeadAttribution()
+  const sourceLabel = attr.utmSource
+    ? `${attr.utmSource}${attr.utmMedium ? `/${attr.utmMedium}` : ''}`
+    : attr.referrer
+
+  const attributionNote = [
+    `SMS Consent: ${submissionPayload.smsConsent ? 'Opted In' : 'Not Opted In'}`,
+    `Source: ${sourceLabel}`,
+    `Landing: ${attr.landingPage}`,
+    attr.lastArticle ? `Last Article: ${attr.lastArticle}` : ''
+  ]
+    .filter(Boolean)
+    .join(' | ')
+
   try {
     if (isConfigured && client) {
       const { error } = await client.from('bookings').insert([
@@ -158,7 +174,7 @@ const handleSubmit = async () => {
           phone: submissionPayload.phone,
           service: submissionPayload.service,
           message: submissionPayload.message,
-          notes: `SMS Consent: ${submissionPayload.smsConsent ? 'Opted In' : 'Not Opted In'}`,
+          notes: attributionNote,
           status: 'pending'
         }
       ])
@@ -167,6 +183,14 @@ const handleSubmit = async () => {
       // محاكاة الإرسال في حال عدم ربط سوبابيس بعد
       await new Promise((resolve) => setTimeout(resolve, 800))
     }
+
+    trackGaEvent('generate_lead', {
+      event_category: 'contact_form',
+      service: submissionPayload.service,
+      lead_source: sourceLabel,
+      landing_page: attr.landingPage,
+      last_article: attr.lastArticle
+    })
 
     submitted.value = true
     form.value = {

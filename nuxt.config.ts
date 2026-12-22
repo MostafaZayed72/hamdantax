@@ -6,7 +6,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       supabaseUrl: process.env.NUXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL || '',
-      supabaseKey: process.env.NUXT_PUBLIC_SUPABASE_KEY || process.env.SUPABASE_KEY || ''
+      supabaseKey: process.env.NUXT_PUBLIC_SUPABASE_KEY || process.env.SUPABASE_KEY || '',
+      gaMeasurementId: 'G-9KL5DLWRNM'
     }
   },
 
@@ -71,6 +72,15 @@ export default defineNuxtConfig({
         { name: 'twitter:title', content: 'Hamdan Tax | Certified Accounting & Tax Advisory' },
         { name: 'twitter:description', content: 'Expert tax preparation, IRS representation, accounting, and financial consulting in Hallandale Beach, Florida.' },
         { name: 'twitter:image', content: 'https://hamdantax.com/logo.png' }
+      ],
+      script: [
+        {
+          src: 'https://www.googletagmanager.com/gtag/js?id=G-9KL5DLWRNM',
+          async: true
+        },
+        {
+          innerHTML: "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9KL5DLWRNM');"
+        }
       ]
     }
   }
