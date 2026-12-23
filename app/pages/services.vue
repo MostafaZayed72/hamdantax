@@ -230,4 +230,34 @@ const servicesFaq = [
     answer: 'Yes. We offer both one-time consulting engagements for specific transactions or restructuring, as well as ongoing advisory support.'
   }
 ]
+
+useSeoMeta({
+  title: 'Tax Preparation, IRS Audit Defense & CPA Services in South Florida | Hamdan Tax',
+  description:
+    'Full-service CPA solutions in Hallandale Beach, Aventura, Hollywood, Miami & Fort Lauderdale: corporate & individual tax returns, Florida sales tax audit defense, bookkeeping & advisory.',
+  ogTitle: 'Tax Preparation, IRS Audit Defense & CPA Services in South Florida | Hamdan Tax',
+  ogDescription:
+    'Corporate & personal tax returns, IRS & Florida DOR representation, S-Corp structuring, and business accounting in South Florida.',
+  ogUrl: 'https://hamdantax.com/services',
+  ogType: 'website',
+  twitterCard: 'summary_large_image'
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/services' }],
+  meta: [
+    { name: 'geo.region', content: 'US-FL' },
+    { name: 'geo.placename', content: 'Hallandale Beach' }
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getLocalBusinessSchema())
+    },
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getFaqSchema(servicesFaq))
+    }
+  ]
+})
 </script>

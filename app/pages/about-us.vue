@@ -235,5 +235,29 @@
 </template>
 
 <script setup lang="ts">
-// صفحة من نحن
+useSeoMeta({
+  title: 'About Beacon CPAs & Hamdan Tax | Hallandale Beach CPAs, EAs & Tax Attorneys',
+  description:
+    'Over 20 years of experience helping business owners across Hallandale Beach, Miami-Dade, Broward, Palm Beach, and nationwide with proactive tax planning, accounting, and IRS defense.',
+  ogTitle: 'About Beacon CPAs & Hamdan Tax | Hallandale Beach, FL',
+  ogDescription:
+    'Meet our team of CPAs, Enrolled Agents, and Tax Attorneys serving South Florida businesses and individuals.',
+  ogUrl: 'https://hamdantax.com/about-us',
+  ogType: 'website',
+  twitterCard: 'summary_large_image'
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/about-us' }],
+  meta: [
+    { name: 'geo.region', content: 'US-FL' },
+    { name: 'geo.placename', content: 'Hallandale Beach' }
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getLocalBusinessSchema())
+    }
+  ]
+})
 </script>

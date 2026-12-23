@@ -425,4 +425,36 @@ const recentPosts = [
     link: '/blog/setting-up-your-business'
   }
 ]
+
+useSeoMeta({
+  title: 'CPA & Tax Accountant in Hallandale Beach, FL | Hamdan Tax (Beacon CPAs)',
+  description:
+    'Licensed CPAs, Enrolled Agents & Tax Attorneys in Hallandale Beach, FL serving Miami-Dade, Broward & Palm Beach. Tax preparation, IRS & Florida sales tax audit defense, S-Corp planning & bookkeeping.',
+  ogTitle: 'CPA & Tax Accountant in Hallandale Beach, FL | Hamdan Tax (Beacon CPAs)',
+  ogDescription:
+    'Proactive tax planning, IRS representation, Florida DOR sales tax audit defense & business accounting in Hallandale Beach and South Florida.',
+  ogUrl: 'https://hamdantax.com/',
+  ogType: 'website',
+  twitterCard: 'summary_large_image'
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/' }],
+  meta: [
+    { name: 'geo.region', content: 'US-FL' },
+    { name: 'geo.placename', content: 'Hallandale Beach' },
+    { name: 'geo.position', content: '25.9812;-80.1484' },
+    { name: 'ICBM', content: '25.9812, -80.1484' }
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getLocalBusinessSchema())
+    },
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getFaqSchema(faqItems))
+    }
+  ]
+})
 </script>

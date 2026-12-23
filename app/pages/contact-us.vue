@@ -92,12 +92,13 @@
           <span class="text-xs uppercase tracking-widest text-brand-300 font-bold">Location & Access</span>
           <h3 class="text-2xl sm:text-3xl font-black mt-2 mb-3">Visit Hamdan Tax in Hallandale Beach</h3>
           <p class="text-slate-400 text-sm max-w-xl">
-            We welcome in-person appointments at our Hallandale Beach office, as well as seamless digital consultations for clients throughout Florida and across the US.
+            Visit our office at <strong class="text-slate-200">800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</strong>—minutes from Aventura, Hollywood, Miami, and Fort Lauderdale—or connect remotely anywhere in Florida and across the US.
           </p>
         </div>
         <a
-          href="https://maps.google.com/?q=Hallandale+Beach+FL"
+          href="https://maps.google.com/?q=800+SE+4th+Ave+Suite+601+Hallandale+Beach+FL+33009"
           target="_blank"
+          rel="noopener noreferrer"
           class="px-8 py-4 rounded-2xl bg-brand-500 hover:bg-brand-600 text-white font-bold text-sm shrink-0 shadow-lg shadow-brand-500/30 transition"
         >
           Open in Google Maps ↗
@@ -108,5 +109,30 @@
 </template>
 
 <script setup lang="ts">
-// صفحة اتصل بنا
+useSeoMeta({
+  title: 'Contact a Hallandale Beach CPA | 800 SE 4th Ave, Suite 601 | Hamdan Tax',
+  description:
+    'Schedule a tax or accounting consultation with Beacon CPAs in Hallandale Beach, FL (serving Aventura, Hollywood, Miami-Dade, Broward & Palm Beach). Call 833-255-8291 or message us online.',
+  ogTitle: 'Contact Beacon CPAs & Hamdan Tax | Hallandale Beach, FL',
+  ogDescription:
+    'Reach our Hallandale Beach CPA office at 800 SE 4th Ave, Suite 601. Serving South Florida and nationwide clients.',
+  ogUrl: 'https://hamdantax.com/contact-us',
+  ogType: 'website',
+  twitterCard: 'summary_large_image'
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: 'https://hamdantax.com/contact-us' }],
+  meta: [
+    { name: 'geo.region', content: 'US-FL' },
+    { name: 'geo.placename', content: 'Hallandale Beach' },
+    { name: 'geo.position', content: '25.9812;-80.1484' }
+  ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(getLocalBusinessSchema())
+    }
+  ]
+})
 </script>
