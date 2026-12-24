@@ -151,6 +151,6 @@ useSeoMeta({
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/terms-and-conditions' }]
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/terms-and-conditions' }]
 })
 </script>

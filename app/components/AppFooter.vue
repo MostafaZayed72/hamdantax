@@ -11,12 +11,12 @@
           <NuxtLink to="/" class="inline-block py-1">
             <img
               src="/logo.png"
-              alt="Hamdan Tax"
+              alt="Beacon CPA's & Tax Consultants"
               class="h-14 sm:h-16 w-auto object-contain brightness-105"
             />
           </NuxtLink>
           <p class="text-sm text-slate-400 leading-relaxed">
-            We deliver expert tax, audit, accounting, and consulting services that keep your business compliant, profitable, and future-ready.
+            Beacon CPA's &amp; Tax Consultants delivers expert tax, audit, accounting, and consulting services in Hallandale Beach, FL and nationwide.
           </p>
           <div class="flex items-center gap-3 pt-2">
             <a href="https://facebook.com" target="_blank" class="w-9 h-9 rounded-lg bg-slate-900 hover:bg-brand-500 hover:text-white flex items-center justify-center transition" aria-label="Facebook">
@@ -51,6 +51,11 @@
               </NuxtLink>
             </li>
             <li>
+              <NuxtLink to="/hallandale-beach-tax-preparation" class="hover:text-brand-400 transition flex items-center gap-2">
+                <span class="text-brand-400">›</span> Hallandale Beach CPA
+              </NuxtLink>
+            </li>
+            <li>
               <NuxtLink to="/blog" class="hover:text-brand-400 transition flex items-center gap-2">
                 <span class="text-brand-400">›</span> Blogs & News
               </NuxtLink>
@@ -80,15 +85,23 @@
             <li class="flex items-start gap-3">
               <span class="text-brand-400 text-lg">📍</span>
               <div>
-                <span class="block text-slate-400 text-xs">Location</span>
-                <span class="text-white font-medium">Hallandale Beach, Florida</span>
+                <span class="block text-slate-400 text-xs">Office Address</span>
+                <a
+                  href="https://maps.google.com/?q=800+SE+4th+Ave+Suite+601+Hallandale+Beach+FL+33009"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-white font-medium hover:text-brand-400 transition block"
+                >
+                  800 SE 4th Ave, Suite 601<br />
+                  Hallandale Beach, FL 33009
+                </a>
               </div>
             </li>
             <li class="flex items-start gap-3">
               <span class="text-brand-400 text-lg">📞</span>
               <div>
                 <span class="block text-slate-400 text-xs">Call any time</span>
-                <a href="tel:786-244-5823" class="text-white font-medium hover:text-brand-400 transition">786-244-5823</a>
+                <a href="tel:833-255-8291" class="text-white font-medium hover:text-brand-400 transition">833-255-8291</a>
               </div>
             </li>
             <li class="flex items-start gap-3">
@@ -129,7 +142,7 @@
 
       <!-- حقوق الملكية والروابط القانونية -->
       <div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <span>Copyright © 2026 Beacon CPA's &amp; Tax Consultants | Hamdan Tax &amp; Associates. All rights reserved.</span>
+        <span>Copyright © 2026 Beacon CPA's &amp; Tax Consultants. All rights reserved.</span>
         <div class="flex items-center gap-4">
           <NuxtLink to="/privacy-policy" class="text-slate-400 hover:text-brand-400 transition">Privacy Policy</NuxtLink>
           <span class="text-slate-700">•</span>

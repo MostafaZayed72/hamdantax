@@ -207,6 +207,21 @@
         subtitle="We specialize in providing comprehensive financial services tailored to meet the unique needs of our clients."
       />
       <FaqAccordion :items="servicesFaq" />
+
+      <div class="mt-12 p-6 sm:p-8 rounded-3xl bg-brand-50 dark:bg-brand-950/30 border border-brand-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <h3 class="text-xl font-black text-slate-900 dark:text-white">Looking for Local Tax Preparation in Hallandale Beach?</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
+            Visit Beacon CPA's &amp; Tax Consultants at 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009 or call 833-255-8291.
+          </p>
+        </div>
+        <NuxtLink
+          to="/hallandale-beach-tax-preparation"
+          class="px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-bold text-sm shrink-0 transition shadow-md"
+        >
+          Hallandale Beach Tax Services →
+        </NuxtLink>
+      </div>
     </section>
   </div>
 </template>
@@ -232,19 +247,19 @@ const servicesFaq = [
 ]
 
 useSeoMeta({
-  title: 'Tax Preparation, IRS Audit Defense & CPA Services in South Florida | Hamdan Tax',
+  title: "Tax Preparation, IRS Audit Defense & CPA Services in Hallandale Beach, FL | Beacon CPA's & Tax Consultants",
   description:
-    'Full-service CPA solutions in Hallandale Beach, Aventura, Hollywood, Miami & Fort Lauderdale: corporate & individual tax returns, Florida sales tax audit defense, bookkeeping & advisory.',
-  ogTitle: 'Tax Preparation, IRS Audit Defense & CPA Services in South Florida | Hamdan Tax',
+    "Full-service CPA solutions by Beacon CPA's & Tax Consultants in Hallandale Beach, Aventura, Hollywood, Miami & Fort Lauderdale: corporate & individual tax returns, Florida sales tax audit defense, bookkeeping & advisory.",
+  ogTitle: "Tax Preparation, IRS Audit Defense & CPA Services | Beacon CPA's & Tax Consultants",
   ogDescription:
-    'Corporate & personal tax returns, IRS & Florida DOR representation, S-Corp structuring, and business accounting in South Florida.',
-  ogUrl: 'https://hamdantax.com/services',
+    'Corporate & personal tax returns, IRS & Florida DOR representation, S-Corp structuring, and business accounting in Hallandale Beach and South Florida.',
+  ogUrl: 'https://www.beaconcpa.net/services',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/services' }],
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/services' }],
   meta: [
     { name: 'geo.region', content: 'US-FL' },
     { name: 'geo.placename', content: 'Hallandale Beach' }

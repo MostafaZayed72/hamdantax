@@ -4,12 +4,12 @@
     <div class="hidden md:block bg-gradient-to-r from-slate-950 via-brand-950 to-slate-950 text-slate-300 py-2 px-4 sm:px-6 lg:px-8 text-xs border-b border-white/5">
       <div class="max-w-7xl mx-auto flex items-center justify-between">
         <div class="flex items-center gap-6">
-          <a href="tel:786-244-5823" class="flex items-center gap-2 hover:text-brand-300 transition font-sans">
+          <a href="tel:833-255-8291" class="flex items-center gap-2 hover:text-brand-300 transition font-sans">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping inline-block"></span>
             <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
             </svg>
-            786-244-5823
+            833-255-8291
           </a>
           <a href="mailto:Info@HamdanTax.com" class="flex items-center gap-2 hover:text-brand-300 transition font-sans">
             <svg class="w-3.5 h-3.5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -19,7 +19,7 @@
           </a>
         </div>
         <div class="flex items-center gap-4 text-xs font-medium">
-          <span>📍 Hallandale Beach, FL</span>
+          <span>📍 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</span>
           <span class="text-brand-400 font-semibold">20+ Years Experience</span>
         </div>
       </div>
@@ -32,7 +32,7 @@
         <NuxtLink to="/" class="flex items-center group py-2">
           <img
             src="/logo.png"
-            alt="Hamdan Tax"
+            alt="Beacon CPA's & Tax Consultants"
             class="h-16 sm:h-18 lg:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
           />
         </NuxtLink>
@@ -68,13 +68,13 @@
 
           <!-- زر الاتصال السريع المباشر -->
           <a
-            href="tel:786-244-5823"
+            href="tel:833-255-8291"
             class="hidden sm:inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-extrabold bg-gradient-to-r from-brand-500 to-sky-500 text-white hover:from-brand-600 hover:to-sky-600 transition-all shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-translate-y-0.5"
           >
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
             </svg>
-            <span>Call 786-244-5823</span>
+            <span>Call 833-255-8291</span>
           </a>
 
           <!-- زر القائمة للأجهزة الذكية -->
@@ -112,10 +112,10 @@
 
       <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-3">
         <a
-          href="tel:786-244-5823"
+          href="tel:833-255-8291"
           class="flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-500 text-white font-bold"
         >
-          <span>Call 786-244-5823</span>
+          <span>Call 833-255-8291</span>
         </a>
       </div>
     </div>

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://hamdantax.com/sitemap.xml
+Sitemap: https://www.beaconcpa.net/sitemap.xml

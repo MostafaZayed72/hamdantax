@@ -265,21 +265,21 @@ const handleComment = () => {
 // تحويل رابط الصورة النسبي إلى رابط مطلق لتحسين معاينة السوشيال ميديا وجوجل
 const absolutePostImage = computed(() => {
   const img = post.value?.image
-  if (!img) return 'https://hamdantax.com/logo.png'
+  if (!img) return 'https://www.beaconcpa.net/logo.png'
   if (img.startsWith('http://') || img.startsWith('https://')) return img
-  return `https://hamdantax.com${img.startsWith('/') ? '' : '/'}${img}`
+  return `https://www.beaconcpa.net${img.startsWith('/') ? '' : '/'}${img}`
 })
 
 // إعداد بيانات السيو الشاملة (SEO Meta Tags & Social Graphs)
 useSeoMeta({
-  title: () => post.value ? (post.value.metaTitle || `${post.value.title} | Hamdan Tax`) : 'Article | Hamdan Tax',
+  title: () => post.value ? (post.value.metaTitle || `${post.value.title} | Beacon CPA's & Tax Consultants`) : "Article | Beacon CPA's & Tax Consultants",
   description: () => post.value?.metaDescription || post.value?.excerpt || '',
   keywords: () => post.value?.keywords?.join(', ') || '',
   ogTitle: () => post.value?.metaTitle || post.value?.title || '',
   ogDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
   ogImage: () => absolutePostImage.value,
   ogType: 'article',
-  ogSiteName: 'Hamdan Tax Certified Accounting & Advisory',
+  ogSiteName: "Beacon CPA's & Tax Consultants",
   twitterCard: 'summary_large_image',
   twitterTitle: () => post.value?.metaTitle || post.value?.title || '',
   twitterDescription: () => post.value?.metaDescription || post.value?.excerpt || '',
@@ -290,7 +290,7 @@ useSeoMeta({
 useHead(() => {
   if (!post.value) return {}
 
-  const currentUrl = `https://hamdantax.com/blog/${post.value.slug}`
+  const currentUrl = `https://www.beaconcpa.net/blog/${post.value.slug}`
   const publishedIso = post.value.dateIso || '2026-11-25T08:00:00+00:00'
 
   const schemaArticle = {
@@ -306,14 +306,14 @@ useHead(() => {
     author: {
       '@type': 'Organization',
       name: post.value.author,
-      url: 'https://hamdantax.com/'
+      url: 'https://www.beaconcpa.net/'
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Hamdan Tax Certified Accounting & Advisory',
+      name: "Beacon CPA's & Tax Consultants",
       logo: {
         '@type': 'ImageObject',
-        url: 'https://hamdantax.com/logo.png'
+        url: 'https://www.beaconcpa.net/logo.png'
       }
     },
     datePublished: publishedIso,
@@ -328,13 +328,13 @@ useHead(() => {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://hamdantax.com/'
+        item: 'https://www.beaconcpa.net/'
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog',
-        item: 'https://hamdantax.com/blog'
+        item: 'https://www.beaconcpa.net/blog'
       },
       {
         '@type': 'ListItem',

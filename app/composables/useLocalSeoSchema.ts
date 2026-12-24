@@ -1,12 +1,11 @@
 export const getLocalBusinessSchema = () => ({
   '@context': 'https://schema.org',
   '@type': ['AccountingService', 'LocalBusiness'],
-  '@id': 'https://hamdantax.com/#organization',
-  name: "Beacon CPA's & Tax Consultants (Hamdan & Associates Inc)",
-  alternateName: 'Hamdan Tax',
-  url: 'https://hamdantax.com',
-  logo: 'https://hamdantax.com/logo.png',
-  image: 'https://hamdantax.com/logo.png',
+  '@id': 'https://www.beaconcpa.net/#organization',
+  name: "Beacon CPA's & Tax Consultants",
+  url: 'https://www.beaconcpa.net',
+  logo: 'https://www.beaconcpa.net/logo.png',
+  image: 'https://www.beaconcpa.net/logo.png',
   description:
     'Certified Public Accountants (CPAs), Enrolled Agents (EAs), and Tax Attorneys in Hallandale Beach, Florida providing tax preparation, IRS & Florida DOR sales tax audit representation, bookkeeping, and S-Corp advisory across South Florida and nationwide.',
   telephone: '+1-833-255-8291',

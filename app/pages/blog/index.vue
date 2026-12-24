@@ -251,13 +251,13 @@ const goToPage = (page: number, shouldScroll = true) => {
 useSeoMeta({
   title: () =>
     currentPage.value > 1
-      ? `Tax Insights & Financial Strategies – Page ${currentPage.value} | Hamdan Tax Blog`
-      : 'Tax Insights, Bookkeeping & Financial Strategies | Hamdan Tax Blog',
-  description: 'Expert guidance on small business bookkeeping, LLC & S-Corp tax planning, IRS audit representation, and strategic accounting by Beacon CPAs & Tax Consultants.',
-  keywords: 'business bookkeeping, small business tax planning, LLC S-Corp tax strategy, IRS tax laws, sales tax audit defense Florida, Hamdan Tax',
-  ogTitle: 'Tax Insights & Bookkeeping Strategies | Hamdan Tax Blog',
+      ? `Tax Insights & Financial Strategies – Page ${currentPage.value} | Beacon CPA's & Tax Consultants`
+      : "Tax Insights, Bookkeeping & Financial Strategies | Beacon CPA's & Tax Consultants",
+  description: "Expert guidance on small business bookkeeping, LLC & S-Corp tax planning, IRS audit representation, and strategic accounting by Beacon CPA's & Tax Consultants in Hallandale Beach, FL.",
+  keywords: "business bookkeeping, small business tax planning, LLC S-Corp tax strategy, IRS tax laws, sales tax audit defense Florida, Beacon CPA's & Tax Consultants",
+  ogTitle: "Tax Insights & Bookkeeping Strategies | Beacon CPA's & Tax Consultants",
   ogDescription: 'Expert guidance on business bookkeeping, year-end tax planning, IRS compliance, and strategic financial management.',
-  ogImage: 'https://hamdantax.com/images/year-end-tax-planning-2026.webp',
+  ogImage: 'https://www.beaconcpa.net/images/year-end-tax-planning-2026.webp',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })
@@ -266,19 +266,19 @@ useHead(() => {
   const links: { rel: string; href: string }[] = [
     {
       rel: 'canonical',
-      href: currentPage.value > 1 ? `https://hamdantax.com/blog?page=${currentPage.value}` : 'https://hamdantax.com/blog'
+      href: currentPage.value > 1 ? `https://www.beaconcpa.net/blog?page=${currentPage.value}` : 'https://www.beaconcpa.net/blog'
     }
   ]
   if (currentPage.value > 1) {
     links.push({
       rel: 'prev',
-      href: currentPage.value === 2 ? 'https://hamdantax.com/blog' : `https://hamdantax.com/blog?page=${currentPage.value - 1}`
+      href: currentPage.value === 2 ? 'https://www.beaconcpa.net/blog' : `https://www.beaconcpa.net/blog?page=${currentPage.value - 1}`
     })
   }
   if (currentPage.value < totalPages.value) {
     links.push({
       rel: 'next',
-      href: `https://hamdantax.com/blog?page=${currentPage.value + 1}`
+      href: `https://www.beaconcpa.net/blog?page=${currentPage.value + 1}`
     })
   }
   return { link: links }

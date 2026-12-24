@@ -33,10 +33,10 @@
 
           <div class="flex items-center gap-4 pt-4">
             <a
-              href="tel:786-244-5823"
+              href="tel:833-255-8291"
               class="px-8 py-4 rounded-xl bg-gradient-to-r from-brand-500 to-sky-500 hover:from-brand-600 hover:to-sky-600 text-white font-bold transition shadow-lg shadow-brand-500/25 flex items-center gap-2"
             >
-              <span>📞 Call 786-244-5823</span>
+              <span>📞 Call 833-255-8291</span>
             </a>
             <NuxtLink
               to="/contact-us"
@@ -236,19 +236,19 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'About Beacon CPAs & Hamdan Tax | Hallandale Beach CPAs, EAs & Tax Attorneys',
+  title: "About Beacon CPA's & Tax Consultants | Hallandale Beach CPAs, EAs & Tax Attorneys",
   description:
-    'Over 20 years of experience helping business owners across Hallandale Beach, Miami-Dade, Broward, Palm Beach, and nationwide with proactive tax planning, accounting, and IRS defense.',
-  ogTitle: 'About Beacon CPAs & Hamdan Tax | Hallandale Beach, FL',
+    "Beacon CPA's & Tax Consultants (800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009) brings over 20 years of experience helping business owners across Hallandale Beach, Miami-Dade, Broward, Palm Beach, and nationwide. Call 833-255-8291.",
+  ogTitle: "About Beacon CPA's & Tax Consultants | Hallandale Beach, FL",
   ogDescription:
-    'Meet our team of CPAs, Enrolled Agents, and Tax Attorneys serving South Florida businesses and individuals.',
-  ogUrl: 'https://hamdantax.com/about-us',
+    'Meet our team of CPAs, Enrolled Agents, and Tax Attorneys serving South Florida businesses and individuals from Hallandale Beach, FL.',
+  ogUrl: 'https://www.beaconcpa.net/about-us',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/about-us' }],
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/about-us' }],
   meta: [
     { name: 'geo.region', content: 'US-FL' },
     { name: 'geo.placename', content: 'Hallandale Beach' }

@@ -51,7 +51,7 @@
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-500"></span>
         </span>
-        <span class="tracking-wide">Trusted Accountants & Strategic Advisors</span>
+        <span class="tracking-wide">Beacon CPA's &amp; Tax Consultants • Hallandale Beach, FL</span>
       </div>
 
       <!-- العنوان الرئيسي الكبير بتدرج اللون اللبني مع ظل نصوص عميق -->
@@ -72,7 +72,7 @@
         data-aos-delay="200"
         class="text-base sm:text-xl text-slate-100 max-w-3xl mx-auto mb-8 sm:mb-10 font-normal leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
       >
-        Running a business is hard. Your finances shouldn’t be. We deliver expert tax, audit, accounting, and consulting services that keep your business compliant, profitable, and future-ready.
+        <strong class="text-white">Beacon CPA's &amp; Tax Consultants</strong> in Hallandale Beach, FL delivers expert tax preparation, IRS &amp; Florida sales tax audit defense, accounting, and strategic consulting for South Florida businesses and individuals.
       </p>
 
       <!-- أزرار الإجراء السريع CTA Buttons -->

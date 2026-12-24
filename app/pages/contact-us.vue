@@ -30,8 +30,8 @@
               </div>
               <div>
                 <span class="block text-xs font-bold uppercase text-slate-400">Call Any Time</span>
-                <a href="tel:786-244-5823" class="text-lg font-bold text-slate-900 dark:text-white hover:text-brand-500 transition font-sans">
-                  786-244-5823
+                <a href="tel:833-255-8291" class="text-lg font-bold text-slate-900 dark:text-white hover:text-brand-500 transition font-sans">
+                  833-255-8291
                 </a>
                 <p class="text-xs text-slate-500 mt-0.5">Monday – Friday: 9:00 AM – 6:00 PM</p>
               </div>
@@ -57,18 +57,24 @@
                 📍
               </div>
               <div>
-                <span class="block text-xs font-bold uppercase text-slate-400">Office Location</span>
-                <span class="text-lg font-bold text-slate-900 dark:text-white">
-                  Hallandale Beach, FL
-                </span>
-                <p class="text-xs text-slate-500 mt-0.5">Serving clients nationwide remotely & locally</p>
+                <span class="block text-xs font-bold uppercase text-slate-400">Office Address</span>
+                <a
+                  href="https://maps.google.com/?q=800+SE+4th+Ave+Suite+601+Hallandale+Beach+FL+33009"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg font-bold text-slate-900 dark:text-white hover:text-brand-500 transition block"
+                >
+                  800 SE 4th Ave, Suite 601<br />
+                  Hallandale Beach, FL 33009
+                </a>
+                <p class="text-xs text-slate-500 mt-0.5">Serving South Florida locally &amp; clients nationwide</p>
               </div>
             </div>
 
             <!-- بطاقة واتساب السريعة -->
             <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
               <a
-                href="https://wa.me/17862445823?text=Hello%20Hamdan%20Tax,%20I%20would%20like%20to%20inquire%20about%20your%20services."
+                href="https://wa.me/18332558291?text=Hello%20Beacon%20CPA's%20%26%20Tax%20Consultants,%20I%20would%20like%20to%20inquire%20about%20your%20services."
                 target="_blank"
                 class="w-full py-3.5 px-6 rounded-2xl bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 transition"
               >
@@ -90,7 +96,7 @@
       <div class="rounded-3xl bg-slate-900 text-white p-8 sm:p-12 shadow-2xl border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-8">
         <div>
           <span class="text-xs uppercase tracking-widest text-brand-300 font-bold">Location & Access</span>
-          <h3 class="text-2xl sm:text-3xl font-black mt-2 mb-3">Visit Hamdan Tax in Hallandale Beach</h3>
+          <h3 class="text-2xl sm:text-3xl font-black mt-2 mb-3">Visit Beacon CPA's &amp; Tax Consultants in Hallandale Beach</h3>
           <p class="text-slate-400 text-sm max-w-xl">
             Visit our office at <strong class="text-slate-200">800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009</strong>—minutes from Aventura, Hollywood, Miami, and Fort Lauderdale—or connect remotely anywhere in Florida and across the US.
           </p>
@@ -110,19 +116,19 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Contact a Hallandale Beach CPA | 800 SE 4th Ave, Suite 601 | Hamdan Tax',
+  title: "Contact Beacon CPA's & Tax Consultants | 800 SE 4th Ave, Suite 601, Hallandale Beach, FL",
   description:
-    'Schedule a tax or accounting consultation with Beacon CPAs in Hallandale Beach, FL (serving Aventura, Hollywood, Miami-Dade, Broward & Palm Beach). Call 833-255-8291 or message us online.',
-  ogTitle: 'Contact Beacon CPAs & Hamdan Tax | Hallandale Beach, FL',
+    "Schedule a tax or accounting consultation with Beacon CPA's & Tax Consultants at 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009 (serving Aventura, Hollywood, Miami-Dade, Broward & Palm Beach). Call 833-255-8291.",
+  ogTitle: "Contact Beacon CPA's & Tax Consultants | Hallandale Beach, FL",
   ogDescription:
-    'Reach our Hallandale Beach CPA office at 800 SE 4th Ave, Suite 601. Serving South Florida and nationwide clients.',
-  ogUrl: 'https://hamdantax.com/contact-us',
+    'Reach our Hallandale Beach CPA office at 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009. Serving South Florida and nationwide clients.',
+  ogUrl: 'https://www.beaconcpa.net/contact-us',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/contact-us' }],
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/contact-us' }],
   meta: [
     { name: 'geo.region', content: 'US-FL' },
     { name: 'geo.placename', content: 'Hallandale Beach' },

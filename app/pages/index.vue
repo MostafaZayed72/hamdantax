@@ -124,10 +124,10 @@
               Learn More
             </NuxtLink>
             <a
-              href="tel:786-244-5823"
+              href="tel:833-255-8291"
               class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/20 backdrop-blur-md transition hover:-translate-y-0.5 flex items-center gap-2"
             >
-              <span>📞 786-244-5823</span>
+              <span>📞 833-255-8291</span>
             </a>
           </div>
         </div>
@@ -253,10 +253,10 @@
               Book a Free Consultation
             </NuxtLink>
             <a
-              href="tel:786-244-5823"
+              href="tel:833-255-8291"
               class="px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition border border-slate-700"
             >
-              Call 786-244-5823
+              Call 833-255-8291
             </a>
           </div>
         </div>
@@ -335,10 +335,13 @@
             CONTACT US
           </span>
           <h2 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white leading-tight">
-            We Are Ready To Serve You
+            Visit Beacon CPA's &amp; Tax Consultants in Hallandale Beach
           </h2>
           <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
-            We specialize in providing comprehensive financial services tailored to meet the unique needs of our clients and support success across industries.
+            Serving businesses and individuals across Hallandale Beach, Aventura, Hollywood, Miami, and Fort Lauderdale with comprehensive tax preparation, audit defense, and accounting services.
+            <NuxtLink to="/hallandale-beach-tax-preparation" class="text-brand-500 hover:underline font-semibold ml-1">
+              Explore Hallandale Beach Tax Preparation →
+            </NuxtLink>
           </p>
 
           <div class="space-y-4 pt-4">
@@ -348,7 +351,7 @@
               </div>
               <div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">Give us a call</div>
-                <a href="tel:786-244-5823" class="text-base font-bold text-slate-900 dark:text-white hover:text-brand-500">786-244-5823</a>
+                <a href="tel:833-255-8291" class="text-base font-bold text-slate-900 dark:text-white hover:text-brand-500">833-255-8291</a>
               </div>
             </div>
 
@@ -368,7 +371,14 @@
               </div>
               <div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">Visit Our Office</div>
-                <div class="text-base font-bold text-slate-900 dark:text-white">Hallandale Beach, FL</div>
+                <a
+                  href="https://maps.google.com/?q=800+SE+4th+Ave+Suite+601+Hallandale+Beach+FL+33009"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-base font-bold text-slate-900 dark:text-white hover:text-brand-500 transition block"
+                >
+                  800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009
+                </a>
               </div>
             </div>
           </div>
@@ -398,7 +408,7 @@ const faqItems = [
   },
   {
     question: 'How do I get started?',
-    answer: 'Simple—schedule a free consultation or call us at 786-244-5823, and we will assess your needs and recommend the right tailored package.'
+    answer: 'Simple—schedule a free consultation or call us at 833-255-8291, and we will assess your needs and recommend the right tailored package.'
   }
 ]
 
@@ -427,19 +437,19 @@ const recentPosts = [
 ]
 
 useSeoMeta({
-  title: 'CPA & Tax Accountant in Hallandale Beach, FL | Hamdan Tax (Beacon CPAs)',
+  title: "Beacon CPA's & Tax Consultants | Hallandale Beach, FL CPA & Tax Services",
   description:
-    'Licensed CPAs, Enrolled Agents & Tax Attorneys in Hallandale Beach, FL serving Miami-Dade, Broward & Palm Beach. Tax preparation, IRS & Florida sales tax audit defense, S-Corp planning & bookkeeping.',
-  ogTitle: 'CPA & Tax Accountant in Hallandale Beach, FL | Hamdan Tax (Beacon CPAs)',
+    "Beacon CPA's & Tax Consultants at 800 SE 4th Ave, Suite 601, Hallandale Beach, FL 33009. Licensed CPAs, EAs & Tax Attorneys serving Miami-Dade, Broward & Palm Beach. Call 833-255-8291.",
+  ogTitle: "Beacon CPA's & Tax Consultants | Hallandale Beach, FL CPA & Tax Services",
   ogDescription:
     'Proactive tax planning, IRS representation, Florida DOR sales tax audit defense & business accounting in Hallandale Beach and South Florida.',
-  ogUrl: 'https://hamdantax.com/',
+  ogUrl: 'https://www.beaconcpa.net/',
   ogType: 'website',
   twitterCard: 'summary_large_image'
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/' }],
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/' }],
   meta: [
     { name: 'geo.region', content: 'US-FL' },
     { name: 'geo.placename', content: 'Hallandale Beach' },

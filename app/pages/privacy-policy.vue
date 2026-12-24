@@ -165,6 +165,6 @@ useSeoMeta({
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://hamdantax.com/privacy-policy' }]
+  link: [{ rel: 'canonical', href: 'https://www.beaconcpa.net/privacy-policy' }]
 })
 </script>
